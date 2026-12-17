@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harsh Kumar</title>
+<meta name="claude:search" content="Portfolio website of Harsh Kumar, a Business Analyst and Data Analyst open to roles anywhere. A deep navy and gold top screen with his illustrated avatar in a blue circle badge surrounded by floating data icons (database, spreadsheet, chart, KPI tile), his name in a huge serif, a one-line pitch and corner labels, followed by a strip of five career numbers, an About section with three working pillars, a journey timeline an Experience section with impact numbers for each role, and a Projects section with thirteen case studies of dashboards, a CRM, an org chart and a Harvard SQL project that open in a full-screen reader. Personal CV site for recruiters.">
+<meta name="description" content="Harsh Kumar, Business Analyst. I turn messy business data into dashboards, systems and decisions that leaders act on. Available to join now.">
+<meta name="theme-color" content="#002349">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{color-scheme:light;--bg:#ffffff;--ink:#002349;--mute:#666666;--line:#e0e0e0;--acc:#c29b40;--gold-ink:#94742a;--teal:#002349;--teal2:#001731;--navy:#001731;--blue:#002349;--card:#f7f7f7;--lav:#f3f5f8;--pink:#f8f5ee;--cream:#eef1f5}
+.hero,nav,#motion{--ink:#ffffff;--mute:#a9b6c6;--line:rgb(255 255 255/.09);color:var(--ink)}
+.tab{display:inline-block;color:var(--ink);font:600 13px/1 "DM Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:0 0 10px;border-bottom:2px solid var(--acc);margin:0 0 26px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.serif{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:.95;margin:0}
+a{color:inherit}
+.mono{font:500 12px/1.6 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.band{padding-block:clamp(48px,8vw,110px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:fixed;z-index:10;top:16px;left:max(5vw,16px);right:max(5vw,16px);max-width:1400px;margin-inline:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 10px 10px 26px;border:1px solid rgb(255 255 255/.1);border-radius:22px;background:rgb(0 23 49/.9);backdrop-filter:blur(14px)}
+nav .logo{font-family:"Instrument Serif",serif;font-size:30px;line-height:1;text-decoration:none}
+nav .links{display:flex;align-items:center;gap:4px}
+nav .links a{text-decoration:none;padding:10px 16px;border-radius:12px;color:#e6ebf5}
+nav .links a:hover{background:rgb(255 255 255/.06)}
+nav .links a.talk{border:1px solid rgb(255 255 255/.18);padding:12px 20px;margin-left:10px;display:inline-flex;gap:24px}
+@media(max-width:760px){nav .links a:not(.talk){display:none}nav{padding-left:18px}nav .logo{font-size:26px}}
+</style>
+<nav aria-label="Main">
+<a class="logo" href="#top">Harsh Kumar</a>
+<div class="links"><a href="#about">About</a><a href="#work">Projects</a><a href="#experience">Experience</a><a class="talk" href="#contact">Let's talk <span aria-hidden="true">↗</span></a></div>
+</nav>
+
+<style>
+.hero{background-color:var(--teal)!important;position:relative;min-height:max(700px,min(100svh,960px));display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,64px);align-items:center;padding:170px max(5vw,16px) 120px;overflow:hidden;isolation:isolate;max-width:none
+background:linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/20% 100%}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:30%;background:linear-gradient(transparent,rgb(0 23 49/.6));z-index:-1}
+.badge{--d:clamp(220px,min(25vw,48vh),430px);position:relative;justify-self:center;order:2;width:var(--d);height:calc(var(--d) * 1.2)}
+.badge .disc{position:absolute;left:0;right:0;bottom:0;height:var(--d);border-radius:50%;background:radial-gradient(circle at 50% 38%,#1d5a9e 0%,#0b3566 55%,#001731 100%);box-shadow:0 0 0 6px #c29b40,0 0 0 14px rgb(194 155 64/.22),0 30px 60px rgb(0 0 0/.35)}
+.badge .clip{position:absolute;inset:0;overflow:hidden;border-radius:0 0 50% 50% / 0 0 41.67% 41.67%}
+.badge .clip img{position:absolute;width:149.1%;left:-6.7%;top:6%;height:auto;display:block}
+.chip{position:absolute;background:#fff;border-radius:16px;padding:10px;box-shadow:0 14px 30px rgb(0 0 0/.28);display:grid;place-items:center;animation:fl 5s ease-in-out infinite}
+.chip svg{display:block;width:100%;height:auto}
+.c1{width:21%;left:-22%;top:56%;animation-delay:-1s}
+.c2{width:23%;left:-15%;top:20%;animation-delay:-2.5s}
+.c3{width:30%;right:-26%;top:24%;animation-delay:-.5s}
+.c4{right:-22%;top:68%;width:auto;padding:12px 16px;background:var(--navy);color:#fff;font:700 15px/1.2 "DM Sans",sans-serif;text-align:left;animation-delay:-3.5s}
+.c4 b{display:block;font:400 30px/1 "Instrument Serif",serif;color:#c29b40}
+.spark{position:absolute;width:12%;animation:tw 2.4s ease-in-out infinite}
+.s1{left:-6%;top:12%}.s2{right:-10%;top:16%;transform:scaleX(-1);animation-delay:-1.2s}
+@keyframes fl{50%{transform:translateY(-10px)}}
+@keyframes tw{50%{opacity:.35}}
+.still .chip,.still .spark,.still .avail::before{animation:none}
+.tl,.tr{position:absolute;top:120px}
+.tl{left:max(5vw,16px);display:flex;align-items:center;gap:10px}
+.tl::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--acc)}
+.tr{right:max(5vw,16px);text-align:right}
+.intro{max-width:720px}
+.kick{color:var(--acc)!important;margin:0 0 22px;line-height:1.8}
+.hero h1{font-size:clamp(64px,8.6vw,156px);letter-spacing:-.025em;line-height:.88}
+.hero h1 em{font-style:italic}
+.pitch{font-size:clamp(18px,1.6vw,22px);line-height:1.5;max-width:34ch;margin:26px 0 32px;color:#dfe6ee}
+.cta{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.cta a{text-decoration:none;display:inline-flex;align-items:center;gap:34px;min-height:52px}
+.cta .pill{border:1px solid var(--acc);border-radius:999px;padding:0 26px;background:var(--acc);color:#001731;font-weight:500}
+.cta .pill:hover{background:#d4b05a}
+.cta .ul{border-bottom:1px solid var(--acc);gap:30px;min-height:44px}
+.bar{position:absolute;left:max(5vw,16px);right:max(5vw,16px);bottom:22px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.bar .live{display:inline-flex;align-items:center;gap:10px;color:var(--ink)}
+.bar .live::before{content:"";width:8px;height:8px;border-radius:50%;background:#2fd27a;box-shadow:0 0 0 4px rgb(47 210 122/.18)}
+.bar .scroll{border-left:1px solid var(--acc);padding-left:18px}
+@media(max-width:900px){.tr{display:none}.bar .right{display:none}}
+@media(max-width:980px){.hero{grid-template-columns:minmax(0,1fr);text-align:center;padding-top:150px;gap:36px}.badge{order:-1;--d:clamp(200px,52vw,330px)}.intro{margin-inline:auto}.pitch{margin-inline:auto}.cta{justify-content:center}.kick{font-size:11px}}
+@media(max-width:600px){.tl{top:104px}.hero{padding-bottom:90px;padding-top:140px}.bar{justify-content:center}.bar .scroll{display:none}.badge{--d:60vw}.c4{font-size:12px;padding:8px 10px}.c4 b{font-size:22px}}
+</style>
+<header class="hero" id="top">
+<div class="badge" aria-hidden="true">
+<div class="disc"></div>
+<div class="clip"><img src="person.png" alt="" width="968" height="727"></div>
+<svg class="spark s1" viewBox="0 0 40 40"><g stroke="#c29b40" stroke-width="5" stroke-linecap="round"><path d="M8 26 2 22"/><path d="M16 14 12 6"/><path d="M28 10 30 2"/></g></svg>
+<svg class="spark s2" viewBox="0 0 40 40"><g stroke="#c29b40" stroke-width="5" stroke-linecap="round"><path d="M8 26 2 22"/><path d="M16 14 12 6"/><path d="M28 10 30 2"/></g></svg>
+<div class="chip c1"><svg viewBox="0 0 64 74"><path d="M6 12v48c0 6 12 10 26 10s26-4 26-10V12z" fill="#002349"/><ellipse cx="32" cy="12" rx="26" ry="9" fill="#c29b40"/><path d="M6 31c0 6 12 10 26 10s26-4 26-10" stroke="#4a6a8f" stroke-width="2.5" fill="none"/><text x="32" y="61" text-anchor="middle" font-family="DM Sans,Arial,sans-serif" font-weight="800" font-size="16" fill="#fff">SQL</text></svg></div>
+<div class="chip c2"><svg viewBox="0 0 64 64"><rect x="4" y="6" width="56" height="52" rx="8" fill="#1e8449"/><rect x="4" y="6" width="56" height="13" rx="8" fill="#27ae60"/><g stroke="#ffffff" stroke-opacity=".75" stroke-width="2"><path d="M4 19h56M4 32h56M4 45h56M23 19v39M42 19v39"/></g><rect x="25" y="34" width="15" height="9" fill="#ffb300"/></svg></div>
+<div class="chip c3"><svg viewBox="0 0 96 70"><rect x="2" y="2" width="92" height="66" rx="8" fill="#f3f5f8"/><g fill="#002349"><rect x="12" y="44" width="11" height="16" rx="2"/><rect x="28" y="36" width="11" height="24" rx="2" fill="#4a6a8f"/><rect x="44" y="30" width="11" height="30" rx="2"/><rect x="60" y="24" width="11" height="36" rx="2" fill="#c29b40"/><rect x="76" y="14" width="11" height="46" rx="2" fill="#001731"/></g><path d="M12 34 32 24 50 28 82 8" stroke="#c29b40" stroke-width="4" fill="none" stroke-linecap="round"/><path d="m74 7 9 0-2 9" stroke="#c29b40" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<div class="chip c4"><b>20+</b>dashboards</div>
+</div>
+<p class="tl mono">Data. Systems. Decisions.</p>
+<p class="tr mono">Delhi, India · Open to any location</p>
+
+<div class="intro">
+<p class="mono kick">Business analysis · Data analytics · Process design</p>
+<h1>Harsh <em>Kumar</em></h1>
+<p class="pitch">I turn messy business data into dashboards, systems and decisions that leaders act on.</p>
+<div class="cta"><a class="pill" href="#work">See my work <span aria-hidden="true">↓</span></a><a class="ul" href="#contact">Start a conversation <span aria-hidden="true">↗</span></a></div>
+</div>
+<div class="bar mono">
+<span class="scroll">Scroll to discover ↓</span>
+<span class="live">Available to join now</span>
+<span class="right">SRCC · Global Business Operations</span>
+</div>
+</header>
+
+<style>
+#motion{position:fixed;z-index:10;right:max(2vw,12px);bottom:64px;display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 16px;border:1px solid rgb(255 255 255/.16);border-radius:10px;background:var(--navy);color:#fff;cursor:pointer;backdrop-filter:blur(10px)}
+#motion i{width:10px;height:10px;border:2px solid currentColor;border-radius:2px}
+#motion[aria-pressed=true] i{background:var(--acc);border-color:var(--acc)}
+@media(max-width:600px){#motion{bottom:14px;padding:0 14px}#motion span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.bar{justify-content:flex-start}}
+</style>
+<button id="motion" class="mono" type="button" aria-pressed="true"><i></i><span>Motion on</span></button>
+
+<style>
+.stats{padding-block:clamp(40px,6vw,72px)}
+.stat{padding:20px 22px 22px;border-radius:4px;background:var(--teal2);color:#fff}
+.stat .serif{font-size:clamp(36px,3.3vw,52px);line-height:1;white-space:nowrap}
+.stat.big{background:#002349}.stat.big .serif{color:#c29b40}
+.stat p{margin:10px 0 0;font-size:15px;line-height:1.45;color:rgb(255 255 255/.8)}
+@media(max-width:900px){.stat:first-child{grid-column:1/-1}}
+</style>
+<section class="stats band" aria-label="Career in numbers">
+<div class="wrap">
+<p class="tab">In numbers</p>
+<div class="grid5" id="stats"></div>
+</div>
+</section>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,6vw,96px)}
+.about h2{font-size:clamp(44px,5.6vw,80px);line-height:1}
+.about h2 em{font-style:italic;color:var(--gold-ink)}
+.about .body p{margin:0 0 18px;font-size:18px;color:#5b5b5b;max-width:58ch}
+.about .body p.lead{font-size:clamp(20px,1.8vw,24px);color:var(--ink);line-height:1.45}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.facts span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px}
+.facts span b{font-weight:500;color:var(--mute);margin-right:6px}
+.pillars{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:clamp(16px,3vw,40px)}
+.pillar{padding:26px;border-radius:4px;background:var(--lav);border-top:2px solid var(--acc)}
+.pillar:nth-child(2){background:var(--pink)}.pillar:nth-child(3){background:var(--cream)}
+.pillar h3{font:400 clamp(32px,3vw,42px)/1 "Instrument Serif",serif;margin:14px 0 12px}
+.pillar h3 em{color:var(--gold-ink)}
+.pillar p{margin:0;color:#5b5b5b;font-size:15.5px}
+@media(max-width:860px){.about .wrap,.pillars{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="about band" id="about">
+<div class="wrap">
+<div>
+<p class="tab">About me</p>
+<h2>Most analysts stop at the report. <em>I build what comes next.</em></h2>
+</div>
+<div class="body">
+<p class="lead">I design the systems the numbers depend on, like the Lead CRM and the compliance workflow I built at Lernern, not just the dashboards on top of them.</p>
+<p>I've worked at both ends of a business. I spent two years on the front line at Amazon, solving 40 to 50 seller cases a day. Then I spent a year and a half in the CEO Office, reporting directly to the CEO and preparing the numbers for leadership and investor reviews. That's why my dashboards answer the questions leaders actually ask.</p>
+<p>I started out in Physics at Hansraj College and later did a PGDM in Global Business Operations at SRCC. Off the clock, I dance, listen to music and play chess, which is good practice for thinking a few moves ahead.</p>
+<div class="facts"><span><b>Based</b>Delhi, open to any location</span><span><b>Languages</b>Hindi, English</span><span><b>Notice</b>Immediate joiner</span></div>
+</div>
+<div class="pillars">
+<div class="pillar"><span class="mono">Analyse</span><h3>Find the <em>signal</em></h3><p>SQL, Python and BI dashboards that turn scattered data into clear KPIs, forecasts and variance stories.</p></div>
+<div class="pillar"><span class="mono">Build</span><h3>Design the <em>system</em></h3><p>CRM workflows, compliance processes and reporting frameworks that make good data the default.</p></div>
+<div class="pillar"><span class="mono">Communicate</span><h3>Drive the <em>decision</em></h3><p>Executive and investor reporting that tells leaders what changed, why, and what to do next.</p></div>
+</div>
+</div>
+</section>
+
+<style>
+.proj{background:#f7f8fa}
+.proj h2{font-size:clamp(44px,5.6vw,80px);margin-bottom:14px}
+.proj h2 em{font-style:italic;color:var(--gold-ink)}
+.proj .intro-p{color:#5b5b5b;max-width:62ch;margin:0 0 26px;font-size:17px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 28px}
+.filters button{font:500 15px "DM Sans",sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #c9d1dc;background:#fff;color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:#002349;border-color:#002349;color:#fff}
+.pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.pcard{background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.pcard:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgb(0 35 73/.12)}
+[hidden]{display:none!important}
+.pcard.feat{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+.pcard.feat.solo{grid-column:auto;display:flex}.pcard.feat.solo .shot{aspect-ratio:16/10}
+.pcard .shot{display:block;aspect-ratio:16/10;background:#002349;overflow:hidden;border:0;padding:0;cursor:pointer;width:100%}
+.pcard.feat .shot{aspect-ratio:auto;min-height:100%}
+.pcard .shot img,.pcard .shot svg{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .5s}
+.pcard:hover .shot img{transform:scale(1.03)}
+.pbody{padding:22px 24px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.plabel{font:600 12px/1 "DM Sans",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-ink)}
+.pbody h3{font:400 clamp(28px,2.6vw,36px)/1.05 "Instrument Serif",serif;color:var(--ink);margin:0}
+.pbody p{margin:0;color:#5b5b5b}
+.pfacts{display:flex;flex-wrap:wrap;gap:8px}
+.pfacts span{background:#f3f5f8;border-radius:4px;padding:7px 10px;font-size:13.5px;color:var(--ink)}
+.pfacts b{font:400 19px/1 "Instrument Serif",serif;color:#002349;margin-right:4px}
+.pacts{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+.pacts button,.pacts a{font:500 15px "DM Sans",sans-serif;min-height:44px;display:inline-flex;align-items:center;gap:10px;padding:0 18px;border-radius:999px;text-decoration:none;cursor:pointer}
+.pacts button{background:#002349;color:#fff;border:1px solid #002349}
+.pacts button:hover{background:#c29b40;border-color:#c29b40;color:#001731}
+.pacts a{border:1px solid #c9d1dc;color:var(--ink);background:#fff}
+.sub-h{font:400 clamp(30px,3vw,40px)/1 "Instrument Serif",serif;color:var(--ink);margin:56px 0 20px}
+.sub-h em{color:var(--gold-ink)}
+.pgrid.small{grid-template-columns:repeat(3,minmax(0,1fr))}
+.pgrid.small .pbody h3{font-size:28px}
+
+/* ---- enhanced project cards ---- */
+.pgrid{gap:28px}
+.pcard{border:1px solid #e2e6ed;border-radius:14px;box-shadow:0 1px 2px rgb(0 35 73/.06),0 10px 28px rgb(0 35 73/.07);position:relative;background:#fff;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.pcard::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,#c29b40,#e3c77d,#c29b40);border-radius:14px 14px 0 0;z-index:2;opacity:.85}
+.pcard:hover{transform:translateY(-6px);border-color:#c29b40;box-shadow:0 2px 4px rgb(0 35 73/.06),0 24px 48px rgb(0 35 73/.16)}
+.pcard .shot{position:relative;background:radial-gradient(circle at 80% 0%,#0f3d70 0%,#002349 60%,#001731 100%);padding:22px 22px 0;display:flex;flex-direction:column}
+.pcard.feat .shot{padding:28px 28px 0}
+.win{flex:1;display:flex;flex-direction:column;border-radius:10px 10px 0 0;overflow:hidden;box-shadow:0 -2px 0 rgb(255 255 255/.06),0 18px 40px rgb(0 0 0/.45);background:#fff;min-height:0}
+.win-bar{display:flex;align-items:center;gap:6px;height:28px;padding:0 12px;background:#eef1f5;border-bottom:1px solid #dde2ea;flex:none}
+.win-bar i{width:9px;height:9px;border-radius:50%;background:#c9d1dc}
+.win-bar i:first-child{background:#e7a3a3}.win-bar i:nth-child(2){background:#e9cf8c}.win-bar i:nth-child(3){background:#9fd0ad}
+.win-bar span{margin-left:8px;font:600 11px "DM Sans",sans-serif;color:#5b6a7d;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:.02em}
+.win-body{flex:1;overflow:hidden;min-height:0;position:relative}
+.pcard .shot .win-body img,.pcard .shot .win-body svg{width:100%;height:100%;object-fit:cover;object-position:top left;display:block}
+.pcard .shot>.art-wrap{flex:1;border-radius:10px 10px 0 0;overflow:hidden;box-shadow:0 18px 40px rgb(0 0 0/.45)}
+.pcard .shot>.art-wrap svg{width:100%;height:100%;display:block;object-fit:cover}
+.pcard:hover .win-body img{transform:scale(1.04)}
+.ptag{position:absolute;top:14px;right:14px;z-index:3;background:#c29b40;color:#001731;font:700 11px/1 "DM Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:7px 11px;border-radius:999px;box-shadow:0 4px 12px rgb(0 0 0/.25)}
+.pbody{padding:24px 26px 26px}
+.pfacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
+.pfacts span{background:#f7f8fa;border:1px solid #e8ebf0;border-left:3px solid #c29b40;border-radius:6px;padding:9px 11px;font-size:12.5px;line-height:1.3;color:#5b5b5b}
+.pfacts b{display:block;font:400 22px/1.05 "Instrument Serif",serif;color:#002349;margin:0 0 3px}
+.pacts button span,.pacts a span{transition:transform .2s}
+.pcard:hover .pacts button span{transform:translateX(4px)}
+.pacts button{box-shadow:0 6px 16px rgb(0 35 73/.18)}
+.pacts a:hover{border-color:#c29b40;color:#94742a}
+@media(max-width:900px){.pgrid,.pgrid.small{grid-template-columns:minmax(0,1fr)}.pcard.feat{grid-template-columns:minmax(0,1fr)}.pcard.feat .shot{aspect-ratio:16/10}}
+
+/* ---- one-at-a-time project slider ---- */
+.slider{position:relative}
+.ptrack{display:flex;gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;padding:10px 2px 26px;margin:-10px -2px 0;outline:none}
+.ptrack::-webkit-scrollbar{display:none}
+.ptrack .pcard{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);min-height:clamp(480px,58vh,600px)}
+.ptrack .pcard:hover{transform:none}
+.ptrack .pcard .shot{aspect-ratio:auto;min-height:100%;padding:28px 28px 0}
+.ptrack .pbody{padding:30px 32px 32px;gap:14px}
+.ptrack .pbody h3{font-size:clamp(34px,3.2vw,46px)}
+.ptrack .pbody p{font-size:17px}
+.sl-arrow{position:absolute;top:calc(50% - 8px);transform:translateY(-50%);z-index:4;width:58px;height:58px;border-radius:50%;border:1px solid #c29b40;background:#002349;color:#fff;font-size:24px;cursor:pointer;box-shadow:0 10px 26px rgb(0 35 73/.3);transition:background .2s,color .2s,opacity .2s}
+.sl-arrow:hover{background:#c29b40;color:#001731}
+.sl-arrow.prev{left:-29px}.sl-arrow.next{right:-29px}
+.sl-arrow:disabled{opacity:0;pointer-events:none}
+.sl-bar{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-top:4px}
+.sl-count{display:flex;align-items:baseline;gap:8px;min-width:0;flex:1}
+.sl-count b{font:400 40px/1 "Instrument Serif",serif;color:#002349}
+.sl-count span{font:500 14px "JetBrains Mono",monospace;color:#666}
+.sl-count em{font-style:normal;color:#94742a;font-weight:600;font-size:15px;margin-left:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sl-dots{display:flex;gap:6px;flex-wrap:wrap}
+.sl-dots button{width:10px;height:10px;border-radius:999px;border:0;padding:0;background:#c9d1dc;cursor:pointer;transition:width .25s,background .25s}
+.sl-dots button[aria-current=true]{width:28px;background:#c29b40}
+.sl-btns{display:flex;gap:10px}
+.sl-btns button{font:500 15px "DM Sans",sans-serif;min-height:46px;padding:0 20px;border-radius:999px;border:1px solid #c9d1dc;background:#fff;color:var(--ink);cursor:pointer}
+.sl-btns button.go{background:#002349;border-color:#002349;color:#fff}
+.sl-btns button:hover{border-color:#c29b40}
+.sl-btns button.go:hover{background:#c29b40;color:#001731}
+.sl-btns button:disabled{opacity:.4;cursor:default}
+@media(max-width:1100px){.sl-arrow.prev{left:-12px}.sl-arrow.next{right:-12px}.sl-arrow{width:48px;height:48px;font-size:20px}}
+@media(max-width:900px){.ptrack .pcard{grid-template-columns:minmax(0,1fr);min-height:0}.ptrack .pcard .shot{aspect-ratio:16/10}.sl-arrow{display:none}.sl-dots{order:3;width:100%}}
+@media(max-width:560px){.sl-btns{width:100%}.sl-btns button{flex:1}.sl-count em{display:none}}
+
+/* ---- in-card image gallery ---- */
+.ptrack .pcard .shot{cursor:default}
+.win-body .gal{position:absolute;inset:0;display:flex;transition:transform .45s ease}
+.still .win-body .gal{transition:none}
+.gslide{flex:0 0 100%;height:100%;overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;scrollbar-color:#c29b40 #eef1f5;background:#0a1f3a;display:flex;flex-direction:column}
+.gslide::-webkit-scrollbar{width:8px}.gslide::-webkit-scrollbar-thumb{background:#c29b40;border-radius:8px}.gslide::-webkit-scrollbar-track{background:#eef1f5}
+.pcard .shot .win-body .gslide img{width:100%;height:auto;flex:none;margin:auto 0;object-fit:initial;display:block;transform:none!important}
+.g-btn{position:absolute;bottom:14px;z-index:3;width:40px;height:40px;border-radius:50%;border:1px solid #c29b40;background:#fff;color:#002349;font-size:18px;cursor:pointer;box-shadow:0 6px 18px rgb(0 0 0/.3);transition:background .2s,opacity .2s}
+.g-btn:hover{background:#c29b40;color:#001731}
+.g-btn:disabled{opacity:0;pointer-events:none}
+.g-prev{left:14px}.g-next{right:22px}
+.g-count{position:absolute;top:12px;right:20px;z-index:3;box-shadow:0 4px 12px rgb(0 0 0/.2);font:600 11px "JetBrains Mono",monospace;color:#002349;background:#fff;border:1px solid #dde2ea;border-radius:999px;padding:3px 9px}
+.g-hint{position:absolute;left:50%;bottom:20px;transform:translateX(-50%);z-index:3;background:#002349;color:#fff;font:600 12.5px "DM Sans",sans-serif;padding:8px 14px;border-radius:999px;box-shadow:0 6px 18px rgb(0 0 0/.3);white-space:nowrap;pointer-events:none;animation:hintb 1.8s ease-in-out infinite}
+.still .g-hint{animation:none}
+@keyframes hintb{50%{transform:translate(-50%,-4px)}}
+
+/* ---- full-size image viewer ---- */
+.g-zoom{position:absolute;top:12px;left:14px;z-index:3;font:600 12.5px "DM Sans",sans-serif;padding:6px 11px;border-radius:999px;border:1px solid #c29b40;background:#fff;color:#002349;cursor:pointer;box-shadow:0 4px 12px rgb(0 0 0/.2)}
+.g-zoom:hover{background:#c29b40;color:#001731}
+.gslide img{cursor:zoom-in}
+#lb{position:fixed;inset:0;z-index:70;background:rgb(0 23 49/.97);display:flex;flex-direction:column}
+#lb[hidden]{display:none!important}
+.lb-bar{flex:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px max(3vw,14px);background:#002349;border-bottom:1px solid rgb(194 155 64/.5)}
+.lb-bar span{color:#fff;font:400 22px/1.15 "Instrument Serif",serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lb-bar div{display:flex;gap:8px;flex:none}
+.lb-bar button{font:500 15px "DM Sans",sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #c29b40;background:transparent;color:#fff;cursor:pointer}
+.lb-bar button:hover{background:#c29b40;color:#001731}
+.lb-body{flex:1;overflow:auto;padding:20px max(2vw,10px) 40px}
+.lb-body img{display:block;width:100%;max-width:1400px;margin:0 auto;border-radius:6px;background:#fff;box-shadow:0 20px 60px rgb(0 0 0/.5)}
+@media(max-width:900px){.lb-body img{width:900px;max-width:none;margin:0}.lb-bar span{font-size:18px}}
+</style>
+<section class="proj band" id="work">
+<div class="wrap">
+<p class="tab">Projects</p>
+<h2>Work that <em>runs the business</em></h2>
+<p class="intro-p">Twelve dashboards and systems from my work at Lernern and my Harvard CS50 SQL project: from tools that leadership and investors use every week to the database course that sharpened my skills. Use the arrows to move from one project to the next, and tap any project to read its full case study.</p>
+<div class="filters" role="group" aria-label="Filter projects">
+<button type="button" data-f="all" aria-pressed="true">All 13 projects</button>
+<button type="button" data-f="ops" aria-pressed="false">Operations and compliance</button>
+<button type="button" data-f="train" aria-pressed="false">Training and L&amp;D</button>
+<button type="button" data-f="leads" aria-pressed="false">Leads and CRM</button>
+<button type="button" data-f="personal" aria-pressed="false">Learning</button>
+</div>
+<div class="slider" id="slider">
+<button class="sl-arrow prev" type="button" id="slPrev" aria-label="Previous project">←</button>
+<div class="ptrack" id="workGrid" tabindex="0" aria-roledescription="carousel" aria-label="Projects, one at a time"></div>
+<button class="sl-arrow next" type="button" id="slNext" aria-label="Next project">→</button>
+</div>
+<div class="sl-bar">
+<div class="sl-count"><b id="slNum">01</b><span id="slTot">/ 15</span><em id="slName"></em></div>
+<div class="sl-dots" id="slDots"></div>
+<div class="sl-btns"><button type="button" id="slPrev2" aria-label="Previous project">← Prev</button><button type="button" id="slNext2" class="go" aria-label="Next project">Next project →</button></div>
+</div>
+</div>
+</section>
+
+<style>
+#cs{position:fixed;inset:0;z-index:50;background:#fff;overflow-y:auto;display:none;color:var(--ink)}
+#cs.open{display:block}
+.cs-bar{position:sticky;top:0;z-index:2;background:#002349;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px max(5vw,16px)}
+.cs-bar span{font:400 22px/1.1 "Instrument Serif",serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cs-bar button{font:500 15px "DM Sans",sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #c29b40;background:transparent;color:#fff;cursor:pointer;flex:none}
+.cs-hero{background:#002349;color:#fff;padding:clamp(28px,5vw,64px) max(5vw,16px) clamp(32px,5vw,56px)}
+.cs-hero .in,.cs-body{max-width:1000px;margin-inline:auto}
+.cs-hero .plabel{color:#c29b40}
+.cs-hero h2{font:400 clamp(44px,6vw,84px)/1 "Instrument Serif",serif;margin:14px 0 16px;color:#fff}
+.cs-hero p{font-size:clamp(18px,1.6vw,21px);color:#dfe6ee;max-width:60ch;margin:0 0 26px}
+.cs-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.cs-facts div{border:1px solid rgb(194 155 64/.5);border-radius:4px;padding:14px 16px}
+.cs-facts b{display:block;font:400 34px/1 "Instrument Serif",serif;color:#c29b40}
+.cs-facts span{font-size:14px;color:#dfe6ee}
+.cs-body{padding:clamp(28px,5vw,56px) max(5vw,16px) 80px}
+.cs-body h3{font:600 13px/1 "DM Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);padding-bottom:10px;border-bottom:2px solid #c29b40;display:inline-block;margin:44px 0 18px}
+.cs-body h3:first-child{margin-top:0}
+.cs-body p,.cs-body li{font-size:17px;color:#4a4a4a;max-width:70ch}
+.cs-body li{margin-bottom:8px}
+.cs-body li b,.cs-body p b{color:var(--ink)}
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:0;margin:6px 0 8px}
+.flow div{background:#f3f5f8;border-top:3px solid #002349;padding:14px 16px;min-width:150px;flex:1}
+.flow div b{display:block;color:var(--ink);font-size:16px}
+.flow div span{font-size:14px;color:#5b5b5b}
+.flow i{align-self:center;padding:0 8px;color:#c29b40;font-style:normal;font-size:22px}
+.cs-code{background:#001731;color:#e8edf3;border-radius:6px;padding:16px 18px;overflow-x:auto;font:13.5px/1.55 "JetBrains Mono",ui-monospace,monospace;margin:8px 0 6px;white-space:pre}
+.cs-code-t{font-weight:600;color:var(--ink);margin:18px 0 0}
+.cs-tools{display:flex;flex-wrap:wrap;gap:8px}
+.cs-tools span{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px}
+.cs-img{margin:10px 0 26px;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#f3f5f8}
+.cs-img img{display:block;width:100%;height:auto}
+.cs-img figcaption{padding:10px 14px;font-size:14px;color:#5b5b5b;border-top:1px solid var(--line);background:#fff}
+.cs-gh{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;background:#c29b40;color:#001731;font-weight:600;text-decoration:none;margin-top:30px}
+.cs-next{margin-top:40px;padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.cs-next button{font:500 15px "DM Sans",sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #c9d1dc;background:#fff;color:var(--ink);cursor:pointer}
+@media(max-width:700px){.flow{flex-direction:column}.flow i{transform:rotate(90deg);text-align:center;padding:4px 0}}
+</style>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Full-size image" hidden><div class="lb-bar"><span id="lbCap"></span><div><button type="button" id="lbPrev" aria-label="Previous image">←</button><button type="button" id="lbNext" aria-label="Next image">→</button><button type="button" id="lbClose">Close ✕</button></div></div><div class="lb-body" id="lbBody"><img id="lbImg" alt=""></div></div>
+<div id="cs" role="dialog" aria-modal="true" aria-labelledby="csTitle" hidden>
+<div class="cs-bar"><span id="csBarTitle"></span><button type="button" id="csClose">Close ✕</button></div>
+<div class="cs-hero"><div class="in"><span class="plabel" id="csLabel"></span><h2 id="csTitle"></h2><p id="csOne"></p><div class="cs-facts" id="csFacts"></div></div></div>
+<div class="cs-body" id="csBody"></div>
+</div>
+
+<style>
+.exp h2{font-size:clamp(44px,5.6vw,80px);margin-bottom:clamp(28px,4vw,48px)}
+.exp h2 em{font-style:italic;color:var(--gold-ink)}
+.job{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:clamp(20px,4vw,56px);padding:clamp(28px,4vw,44px) 0;border-top:1px solid var(--line)}
+.job:last-child{border-bottom:1px solid var(--line)}
+.logo-tile{display:flex;align-items:center;justify-content:center;width:200px;height:84px;padding:14px 18px;margin:0 0 18px;background:#fff;border:1px solid #e2e6ed;border-radius:14px;box-shadow:0 1px 2px rgb(0 35 73/.06),0 10px 24px rgb(0 35 73/.08);position:relative;overflow:hidden}
+.logo-tile::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:#c29b40}
+.logo-tile.dark{background:#002349;border-color:#002349}
+.logo-tile img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.job .co{font:400 clamp(36px,3.6vw,52px)/1 "Instrument Serif",serif;color:var(--ink);margin:0 0 10px}
+.job .role{font-weight:600;color:var(--ink);margin:0}
+.job .when{color:var(--mute);font-size:15px;margin:4px 0 0}
+.job ul{margin:0;padding-left:20px;color:#5b5b5b;font-size:17px}
+.job li{margin:0 0 10px}
+.job li b{color:var(--ink);font-weight:600}
+.impact{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:0 0 22px}
+.impact div{background:#002349;color:#fff;border-radius:4px;padding:14px 16px}
+.impact strong{display:block;font:400 34px/1 "Instrument Serif",serif;color:#c29b40}
+.impact span{font-size:13.5px;line-height:1.35;display:block;margin-top:6px;color:rgb(255 255 255/.82)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tools span{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:5px 12px;color:var(--ink);background:#fff}
+@media(max-width:820px){.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="exp band" id="experience">
+<div class="wrap">
+<p class="tab">Experience</p>
+<h2>Where I've made <em>an impact</em></h2>
+<div id="jobs"></div>
+</div>
+</section>
+
+<style>
+.journey h2{font-size:clamp(44px,5.6vw,80px);margin-bottom:clamp(28px,4vw,48px)}
+.journey h2 em{font-style:italic;color:var(--gold-ink)}
+.tl-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.tl-list li{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line);transition:background .2s,padding .2s}
+.tl-list li:hover{background:var(--lav);padding-inline:12px}
+.tl-list .yr{font:400 clamp(30px,3vw,40px)/1 "Instrument Serif",serif;color:var(--ink)}
+.tl-list b{font-weight:500;font-size:18px}
+.tl-list span{color:var(--mute)}
+.tl-list li.now .yr{color:var(--gold-ink)}
+.tl-list li.now b::after{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#2fd27a;margin-left:10px;vertical-align:middle}
+@media(max-width:700px){.tl-list li{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<section class="journey band" id="journey">
+<div class="wrap">
+<p class="tab">Journey</p>
+<h2>From physics to <em>business decisions</em></h2>
+<ol class="tl-list" id="journeyList"></ol>
+</div>
+</section>
+
+<style>
+.next h2{font-size:clamp(40px,5vw,64px);margin-bottom:12px}
+.next h2 em{font-style:italic;color:var(--gold-ink)}
+.next>.wrap>p{color:var(--mute);margin:0 0 28px}
+.next ol{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:12px;margin:0;padding:0;list-style:none}
+.next li{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:20px}
+.next li b{display:block;font-weight:500}
+.next li span{font-size:14px;color:var(--mute)}
+</style>
+<section class="next band" id="next">
+<div class="wrap">
+<h2>More sections <em>coming</em></h2>
+<p>Draft: this page is being built one part at a time. These come next.</p>
+<ol id="parts"></ol>
+</div>
+</section>
+<span id="contact"></span>
+
+<script>
+{
+const stats = [
+  { n: "~7", t: "years of work experience across analytics, operations and education", big: true },
+  { n: "20+", t: "dashboards built for leadership, regional heads and teams", big: true },
+  { n: "1", t: "Lead CRM designed from scratch, capture to conversion", big: true },
+  { n: "15,000+", t: "rows of business data reconciled across sources" },
+  { n: "40–50", t: "Amazon seller cases handled a day" }
+];
+const parts = [
+  ["Skills and tools", "SQL, Python, BI tools"], ["Education", "SRCC and Hansraj College"],
+  ["Content", "@datadudeharsh and more"], ["Proof", "Recognition and recommendations"],
+  ["Contact", "Email, LinkedIn, CV"]
+];
+const journey = [
+  ["Dec 2026", "Open to new roles", "Business Analyst and Data Analyst, immediate joiner", "now"],
+  ["2025", "Business Analyst, Lernern", "CEO Office: dashboards, Lead CRM, AOP and workforce planning"],
+  ["2024", "Data Analyst Intern, Droom", "EV market intelligence for leadership"],
+  ["2023", "Joined SRCC", "PGDM in Global Business Operations, 2023 to 2025"],
+  ["2021", "Amazon", "Selling Partner Support, chosen as a Training Matter Expert"],
+  ["2017", "Distil Education", "R&D Specialist, curriculum research and content"],
+  ["2016", "Hansraj College", "BSc Physics"]
+];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById("stats").innerHTML = stats.map(s => `<div class="stat${s.big ? " big" : ""}"><div class="serif">${esc(s.n)}</div><p>${esc(s.t)}</p></div>`).join("");
+const jobs = [
+  { co: "Lernern", logo: "img/logos/lernern.png", dark: true, role: "Business Analyst, CEO Office", when: "Jul 2025 to Dec 2026 · Delhi",
+    impact: [["30,000", "leads run through a CRM I designed"], ["10", "telecallers using it"], ["20+", "states covered across India"], ["15", "NSDC courses approved"], ["~8 hrs", "of manual prep cut from review calls"]],
+    did: [
+      "<b>Built 20+ dashboards used across the whole company</b>, from the teams entering data to managers and the leadership team.",
+      "<b>Designed a Lead CRM from scratch</b>: capture, distribution, telecaller follow-up and conversion. It handled about 30,000 leads across 10 telecallers.",
+      "<b>Automated recurring reports</b>, cutting about 8 hours of manual prep from review calls: 3 hours for operations, 2 for sourcing and 3 for finance.",
+      "<b>Reported directly to the CEO</b>, owning weekly, monthly, leadership and investor reporting across 20+ states.",
+      "<b>Structured the NSDC course-approval workflow end to end</b> and turned it into a repeatable ClickUp process, getting 15 courses approved.",
+      "Standardised headcount, billing, workforce planning and AOP tracking, and caught errors (like cumulative vs monthly headcount) before they reached leadership."
+    ],
+    tools: ["SQL", "Python", "Looker Studio", "Google Sheets", "Apps Script", "AppSheet", "PGAdmin", "ClickUp"] },
+  { co: "Droom", logo: "img/logos/droom.png", role: "Data Analyst Intern", when: "Jun 2024 to Aug 2024 · Delhi",
+    did: [
+      "<b>Built a market intelligence report</b> for Droom's entry into electric vehicles, comparing players like Spinny, CarDekho and CarWale on positioning, revenue models and risks.",
+      "Tracked competitor performance in Excel dashboards using SEMrush, Google Analytics and Tracxn.",
+      "Presented the findings to senior stakeholders, feeding into EV catalogue and market strategy."
+    ],
+    tools: ["Excel", "SEMrush", "Google Analytics", "Tracxn"] },
+  { co: "Amazon", logo: "img/logos/amazon.png", role: "Selling Partner Support", when: "Apr 2021 to Aug 2023 · Delhi",
+    did: [
+      "<b>Handled 40 to 50 seller cases a day</b> while meeting quality, satisfaction and SLA targets.",
+      "Spotted a recurring seller pain point and helped improve the Seller Central payment workflow, so sellers could help themselves.",
+      "<b>Chosen as a Training Matter Expert</b> to train new joiners, for consistent top performance and process knowledge."
+    ],
+    tools: ["KPI dashboards", "Seller Central", "Cross-team coordination"] },
+  { co: "Distil Education", logo: "img/logos/distil.jpg", role: "R&D Specialist", when: "Feb 2017 to Nov 2019 · Delhi",
+    did: [
+      "Researched and built curriculum content end to end, aligned to learning goals.",
+      "Worked across teams on content rollout and tracked module progress and quality in Excel."
+    ],
+    tools: ["Research", "Excel", "Content design"] }
+];
+document.getElementById("jobs").innerHTML = jobs.map(j => `<article class="job">
+<div>${j.logo ? `<div class="logo-tile${j.dark ? " dark" : ""}"><img src="${j.logo}" alt="${esc(j.co)} logo"></div>` : ""}<h3 class="co">${esc(j.co)}</h3><p class="role">${esc(j.role)}</p><p class="when">${esc(j.when)}</p></div>
+<div>${j.impact ? `<div class="impact">${j.impact.map(m => `<div><strong>${esc(m[0])}</strong><span>${esc(m[1])}</span></div>`).join("")}</div>` : ""}
+<ul>${j.did.map(d => `<li>${d}</li>`).join("")}</ul>
+<div class="tools">${j.tools.map(t => `<span>${esc(t)}</span>`).join("")}</div></div>
+</article>`).join("");
+/* ===== PROJECTS: add a new project by copying one block below ===== */
+
+function kpiArt(title, kpis, label) {
+  const w = 640, tile = (x, y, k, acc) => `<rect x="${x}" y="${y}" width="170" height="96" rx="6" fill="${acc ? "#c29b40" : "#0b3566"}"/><text x="${x + 14}" y="${y + 28}" font-family="DM Sans,Arial" font-size="13" fill="${acc ? "#001731" : "#c8d0db"}">${k[1]}</text><text x="${x + 14}" y="${y + 72}" font-family="Instrument Serif,Georgia,serif" font-size="38" fill="${acc ? "#001731" : "#fff"}">${k[0]}</text>`;
+  return `<svg viewBox="0 0 ${w} 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${title}: key numbers"><rect width="${w}" height="400" fill="#002349"/><rect width="${w}" height="64" fill="#001731"/><text x="30" y="41" font-family="DM Sans,Arial" font-size="20" font-weight="700" letter-spacing="1" fill="#fff">${title.toUpperCase()}</text><rect x="30" y="86" width="150" height="26" rx="13" fill="#c29b40"/><text x="105" y="104" text-anchor="middle" font-family="DM Sans,Arial" font-size="12" font-weight="700" fill="#001731">${label}</text>${kpis.map((k, i) => tile(30 + (i % 3) * 196, (kpis.length > 3 ? 130 : 170) + Math.floor(i / 3) * 116, k, i === 0)).join("")}<g fill="none" stroke="#c29b40" stroke-width="2"><path d="M30 ${kpis.length > 3 ? 372 : 340} q60 -30 120 -10 t120 -20 t120 10 t120 -30 t120 0"/></g></svg>`;
+}
+
+const projects = [
+  { id: "ops", kind: "work", cat: "ops", feat: true, label: "Work · Lernern · Looker Studio", title: "Operations Dashboard",
+    thumb: "img/ops-t.jpg", gh: "https://github.com/Harshvardan23/Operations-Dashbaord",
+    one: "A weekly, pan-India view of headcount health that everyone from the data-entry teams to top management reads every Monday. All operations decisions run on it.",
+    facts: [["700+", "clients"], ["27,000+", "headcount"], ["Every Monday", "9 AM auto-refresh"]],
+    cs: {
+      problem: "<p>The business runs across India with <b>700+ clients and 27,000+ headcount</b>. Each region has a Regional Head, and under them a team fills in the weekly data (their MIS). The Regional Heads, MIS, the People Operations Head and leadership all needed to read that data, but it was too scattered to see in one place, let alone make decisions from.</p>",
+      built: ["<b>One weekly dashboard for everyone in operations</b>, from the people entering the data to top management, designed so each level finds what it needs.", "<b>Read every Monday</b>, with accurate numbers. All operations decisions are made from this report.", "An executive summary of active headcount by product (Core, Workforce, Degree, Apprentice, Technical), each with its week-on-week change.", "New joinings, leaves, dropouts and returns from leave for the week.", "A client-wise weekly trend by Regional Head and mode of dealing (Inbound, Vendor Managed, Syndicate), with the change in headcount highlighted.", "Region breakdown, new clients joined this week, current vs previous week tracking per client, and a weekly distribution of last month's active headcount.", "A historical view: headcount by product and a client-wise monthly trend."],
+      flow: [["WMS", "Regional teams enter headcount every week"], ["PostgreSQL", "The live database, system of record"], ["pgAdmin 4 view", "Joins the WMS tables into one shape"], ["Looker Studio", "Live connection to the view"], ["Auto-refresh", "Every Monday, 9:00 AM"]],
+      tools: ["PostgreSQL", "pgAdmin 4", "SQL views", "Looker Studio", "WMS"],
+      images: [["img/ops.jpg", "The full Operations Dashboard"]] } },
+
+  { id: "inv", kind: "work", cat: "ops", label: "Work · Lernern · Looker Studio", title: "Investors Dashboard",
+    thumb: "img/inv-t.jpg", gh: "https://github.com/Harshvardan23/Investors-Dashboard",
+    one: "The business-health report sent to current investors, and the same dashboard used to pitch new ones.",
+    facts: [["2021–2026", "headcount history"], ["Pan-India", "footprint map"], ["Investor", "and pitch use"]],
+    cs: {
+      problem: "<p>Investors needed a clear, trustworthy picture of how the business was doing, and the company needed something it could also show new investors when pitching. It had to tell the growth story at a glance and still hold up to detailed questions.</p>",
+      built: ["<b>A pan-India headcount footprint map</b> with active headcount by region, product and mode of dealing.", "An executive summary of active headcount by product with weekly change, plus new clients onboarded each month.", "<b>Growth over time:</b> year-end headcount from 2021 to 2026, month-end headcount with a projection line, and a year-over-year comparison from 2023 to 2026.", "Month-end headcount by product and by region.", "Top 10 clients by headcount and product, and headcount by product with its share of the total.", "Candidate demographics: share by state and an age-wise distribution."],
+      flow: [["WMS", "Weekly headcount, client and candidate data"], ["PostgreSQL", "System of record"], ["pgAdmin 4 view", "One output shape for reporting"], ["Looker Studio", "Live connection"], ["Auto-refresh", "Every Monday, 9:00 AM"]],
+      tools: ["PostgreSQL", "pgAdmin 4", "Looker Studio", "Geo maps", "Time-series charts"],
+      images: [["img/inv.jpg", "The full Investors Dashboard"]] } },
+
+  { id: "comp", kind: "work", cat: "ops", label: "Work · Lernern · Looker Studio", title: "Compliance Dashboard",
+    thumb: "img/comp-t.jpg", gh: "https://github.com/Harshvardan23/Compliance_Dashboard",
+    one: "Tracks every candidate from enrolment to document compliance, class attendance and stipend billing, so regional teams can find and close their own gaps.",
+    facts: [["4", "tables joined at different grains"], ["4", "Looker Studio blends"], ["4", "document types checked: MOU, WC, MC, GPA"]],
+    cs: {
+      problem: "<p>The organisation places candidates at employer sites for paid apprenticeships with structured learning, across hundreds of clients and thousands of candidates. <b>What happens on the ground moves faster than what's recorded in the system</b>: operations count a candidate as active the moment they start work, but the system only counts them once all their documents are in. Leadership needed to see where compliance was breaking, and regional teams needed to fix it.</p>",
+      built: ["<b>Active vs Ongoing headcount and Compliance %</b> for every Regional Head, drilling down by mode of dealing and client.", "<b>TAL (Total Active Learners)</b> from class attendance, with trainer-by-client views that connect trainers to attendance.", "Revenue model compliance, flagging clients with no revenue model so they can be fixed.", "A stipend-billing check for Inbound clients, where an unbilled stipend is a direct financial risk.", "Ongoing candidates missing an employee code, and candidates missing admission or offer letters.", "<b>Document validity for every client</b> (MOU, Workmen's Compensation, MC, Group Personal Accident), plus a tracker of contracts expiring next month.", "Year-over-year client onboarding trend."],
+      flow: [["WMS", "Candidates, headcount and attendance"], ["Cloud storage", "Central raw data store"], ["PostgreSQL", "Queried into 4 core tables"], ["Looker Studio", "4 blends, calculated fields"]],
+      extra: "<h3>The hard part: four grains of data</h3><p>A client is onboarded once, headcount is reported weekly, candidates enrol one by one, and attendance is logged per class per week. I built <b>four blends</b> to join these correctly, including one on a <b>composite key (Client ID + Product + Mode of Dealing)</b>, because one client can run several products under different deals and a plain Client ID join would misattribute headcount.</p><p>Compliance % can go above 100% when system registrations catch up on a backlog faster than new active headcount is added. That's expected, and it's a signal worth investigating rather than a data error.</p>",
+      logic: [["Compliance %", "SUM(Ongoing HC) / SUM(Active HC (CW))"], ["Active HC, current week", "CASE\n  WHEN DATETIME_DIFF(CURRENT_DATE(), week_start_date, WEEK) = 1\n  THEN updated_hc + leave\n  ELSE 0\nEND"], ["Contracts expiring next month (handles December to January)", "CASE\n  WHEN MONTH(DATE(contract_end_date)) =\n    CASE WHEN MONTH(CURRENT_DATE()) = 12 THEN 1\n         ELSE MONTH(CURRENT_DATE()) + 1 END\n   AND YEAR(DATE(contract_end_date)) =\n    CASE WHEN MONTH(CURRENT_DATE()) = 12 THEN YEAR(CURRENT_DATE()) + 1\n         ELSE YEAR(CURRENT_DATE()) END\n  THEN 'Expiring Next Month'\n  ELSE 'Not Next Month'\nEND"]],
+      tools: ["PostgreSQL", "pgAdmin", "Looker Studio blends", "Calculated fields", "Composite keys"],
+      images: [["img/comp.jpg", "The full Compliance Dashboard"]] } },
+
+  { id: "crm", kind: "work", cat: "leads", label: "Work · Lernern · PostgreSQL, Python, AppSheet", title: "Production Lead CRM, built from scratch",
+    thumb: "img/crm-t.jpg", gh: "https://github.com/Harshvardan23/appsheet-lead-crm",
+    one: "I replaced a paid calling CRM with one system I designed and built alone: a PostgreSQL-to-Sheets sync, an AppSheet app for telecallers and managers, and live dashboards. Two lead pipelines now run in one place.",
+    facts: [["30,000+", "leads in one system"], ["2", "fully automated pipelines"], ["₹0", "licence cost"]],
+    cs: {
+      problem: "<p>The telecalling team worked candidate leads through <b>two channels that never spoke to each other</b>. Offline leads lived in the WFM system on PostgreSQL and were followed up in spreadsheets, with no automated call record. Online leads came from Meta ad forms into a <b>separate, licensed calling CRM</b> with its own login and a monthly subscription. There was no shared system of record, so a manager checking pipeline health had to compare two tools by hand.</p><p>The brief was not a clean slate: telecallers were already using the paid platform every day. The replacement had to be just as reliable from day one, own its data pipeline outright, and go live <b>without dropping a single lead</b>, built by one analyst with no licence budget.</p>",
+      built: ["<b>A hand-written PostgreSQL to Google Sheets sync</b> in Python: extraction query, validation check, then a safe clear-and-rewrite of the Leads tab every day, with the Call Log never touched.", "<b>The Meta pipeline:</b> ad-form leads mirrored into a working sheet through IMPORTRANGE, with phone numbers cleaned so every format (p:, +91, +1, 10 digits) becomes one key.", "<b>A rank-and-range quota engine</b> for lead assignment: unassigned leads are ranked oldest first, managers set a quota per telecaller, and SUMIFS ranges recalculate instantly so leads route themselves.", "<b>One AppSheet app for both pipelines</b>, with a single role check that gives telecallers their own queue and managers the whole team, a leaderboard and assignment control.", "<b>An automated call lifecycle:</b> a guarded Start Call and Dial, call duration stamped automatically on End Call, and a bot that pushes the call outcome back to the lead record.", "<b>One-tap reports:</b> a telecaller picks a date range, taps Send Report, and a summary built from live data lands in the manager's inbox.", "<b>Live dashboards</b> for both pipelines, including a reconciliation of Meta joinees against verified joinees in the WFM system.", "Raw lead data is never overwritten: a separate Processed Leads table owns the 12-stage status, which mirrors the team's existing calling process, so no retraining was needed."],
+      flow: [["PostgreSQL + Meta ads", "Two independent lead sources"], ["Python sync + IMPORTRANGE", "Daily into Google Sheets"], ["Quota engine", "Leads route to telecallers"], ["AppSheet app", "Call, log, update status"], ["Call Log + dashboards", "Live funnel and email reports"]],
+      extra: "<h3>The results</h3><ul><li><b>Offline pipeline:</b> 15,919 leads tracked, 37.3% conversion and 2,074 joined candidates, with zero manual reporting.</li><li><b>Online pipeline:</b> 14,203 leads processed, an average of 11 days to convert, and Meta joinees reconciled against the WFM (87 reported vs 49 verified).</li><li>About 30,000 leads across both pipelines, used by 10 telecallers, with ₹0 in new software licences.</li></ul><h3>What this build taught me</h3><ul><li>Views built on filtered slices don't inherit table actions, so every action had to be attached again at slice level.</li><li>Conditional required fields beat blanket required fields: required on edit, optional on create, so one form serves both states.</li><li>A number-versus-text key mismatch made a lookup return blank with no error; matching on TEXT() fixed it.</li><li>When a design gets too tangled to verify end to end, restarting clean beats patching it.</li></ul>",
+      logic: [["Daily WFM to Sheets sync (Python)", "rows = pg_conn.execute(LEADS_QUERY).fetchall()\n# sanity check before wiping the sheet\nassert all(r.lead_id and r.lead_status\n           and r.wfm_user_name for r in rows)\nsheet.worksheet(\"Leads\").clear()\nsheet.worksheet(\"Leads\").update([HEADERS] + [list(r) for r in rows])"], ["Role check: telecaller or manager", "ISBLANK(LOOKUP(USEREMAIL(), \"Managers\", \"Manager Email\", \"Manager ID\"))\n-> TRUE  = telecaller view\n-> FALSE = manager view"], ["Guard: no second open call", "COUNT(SELECT(Call Log[call_log_id],\n  AND(ISBLANK([call_end_time]),\n      [telecaller] = USEREMAIL()))) = 0"], ["Call duration, stamped automatically", "ROUND(TOTALSECONDS(NOW() - [call_start_time]) / 60, 2)"], ["Phone number cleaning", "RIGHT(SUBSTITUTE(SUBSTITUTE(phone, \"p:\", \"\"), \"+\", \"\"), 10)"]],
+      tools: ["PostgreSQL", "SQL", "Python", "Google Sheets", "AppSheet", "Looker Studio", "Process automation"],
+      images: [["img/crm-all.jpg", "The full CRM case study deck, all 15 slides"]] } },
+  { id: "cc", kind: "work", cat: "ops", label: "Work · Lernern · Looker Studio", title: "Client Compliance and Performance Dashboard",
+    thumb: "img/cdb-t.jpg", gh: "https://github.com/Harshvardan23/client-compliance-performance-dashboard",
+    one: "Monitors the whole client lifecycle across India: status, onboarding, document validity, contract renewals and how each Regional Head is performing.",
+    facts: [["526", "clients tracked"], ["YoY", "onboarding trend"], [">90%", "active-ratio target bands"]],
+    cs: {
+      problem: "<p>The company manages hundreds of clients across regions, agreements and engagement models, with data entered continuously by on-ground teams. It needed <b>one reliable source of truth</b> for client health: internal teams to spot and act on compliance gaps, and leadership to see execution and risk clearly.</p>",
+      built: ["<b>Client status at a glance</b> (active, inactive, returned, draft), built from a single status column using calculated fields, without changing the database.", "<b>Month-by-month onboarding compared year over year</b>, counting only approved clients with valid onboarding dates.", "<b>Regional Head performance:</b> total vs active clients and an active ratio, banded into high (above 90%) and mid (70 to 90%) so leaders can step in quickly.", "Industry onboarding compliance, document validity and contract renewal views.", "A documented data model and data-flow diagram so anyone can understand and maintain it."],
+      flow: [["WMS", "Operational data from on-ground teams"], ["Cloud storage (AWS)", "Central raw store"], ["PostgreSQL", "Queried into analysis-ready extracts"], ["Google Sheets", "Controlled corrections and checks"], ["Looker Studio", "KPIs, filters, calculated fields"]],
+      logic: [["Status counts from one column", "CASE\n  WHEN Status = 'Inactive' THEN Client ID\n  ELSE NULL\nEND"], ["Active ratio per Regional Head", "SUM(CASE WHEN Status = 'Approved' THEN Client ID ELSE NULL END)\n/ SUM(Client ID)"]],
+      tools: ["PostgreSQL", "pgAdmin", "Google Sheets", "Looker Studio", "draw.io"],
+      images: [["img/cdb.jpg", "The full Client Database dashboard: executive summary, onboarding compliance and document compliance"], ["img/cc-flow.jpg", "Data flow from WMS to Looker Studio"]] } },
+
+  { id: "ld", kind: "work", cat: "train", label: "Work · Lernern · Looker Studio", title: "Learning and Development Dashboard",
+    thumb: "img/ldfull-t.jpg", gh: "",
+    one: "Module competency assessment across clients, trainers and products, showing how much training was assigned, assessed and completed.",
+    facts: [["23,982", "ongoing candidates"], ["4,543", "modules completed"], ["5", "product lines tracked"]],
+    cs: {
+      problem: "<p>The L&D team needed to see whether training was actually landing: for every client and trainer, how many candidates were ongoing, how many modules were assigned, how many went through physical assessment and how many were completed.</p>",
+      built: ["<b>An executive summary</b> of ongoing candidates, physical assessment attachments and modules completed, with a trainer-level summary when a trainer is selected.", "<b>A client and trainer summary</b> with filters for client, date range, client ID and trainer.", "Client and product-wise headcount mapping: ongoing candidates, physical assessments, attendance, session visits and modules completed.", "<b>Product analysis</b> of modules assigned vs modules marked through assessment across Core, Degree, Boost, Apprentice and Technical.", "A trainer and industry summary split by Degree and Core.", "<b>Trainer workload and progress</b> down to each candidate, with enrolment ID and Regional Head."],
+      flow: [["WMS", "Candidate and training data"], ["PostgreSQL", "System of record"], ["Looker Studio", "Filters, blends and summaries"]],
+      tools: ["Looker Studio", "PostgreSQL", "Calculated fields", "Filters and controls"],
+      images: [["img/ldfull.jpg", "The full Learning and Development dashboard"]] } },
+
+
+  { id: "meta", kind: "work", cat: "leads", label: "Work · Lernern · Looker Studio", title: "Meta-CRM Leads Dashboard",
+    thumb: "img/meta-t.jpg", gh: "",
+    one: "Follows every lead from Meta ad campaigns through the telecalling pipeline, from first contact to joining, by account owner and campaign.",
+    facts: [["21,771", "leads tracked"], ["11,507", "leads contacted"], ["14 days", "average time to convert"]],
+    cs: {
+      problem: "<p>Paid social campaigns were bringing in thousands of leads, worked by a team of telecallers. Managers needed to know <b>which campaigns and which account owners were actually turning leads into joiners</b>, and how fast, instead of just counting leads in.</p>",
+      built: ["<b>Executive summary</b> of total leads, contacted leads, conversion % and average days to convert, each with week-on-week change, plus a lead funnel.", "<b>A lead performance matrix</b> by account owner, status and campaign, week by week.", "Lead acquisition and conversion trend, drilling from year to month.", "<b>Sourcing breakdown</b> by account owner and campaign, comparing total leads with joined leads across 97 campaigns.", "Pipeline stages from New Lead through Not Answered, Follow up, Qualified, Offer Accepted, In-transit and Joined, down to Dropout and Not Interested.", "Lead priority (rank) vs contacted %, lead influx from daily down to hourly, and a lead-level summary with call dispositions."],
+      flow: [["Meta Lead Ads", "Campaign leads"], ["Lead CRM", "Telecallers log every call"], ["Google Sheets", "Same workbook as the CRM"], ["Looker Studio", "Funnel, owners, campaigns"]],
+      tools: ["Looker Studio", "Google Sheets", "AppSheet CRM data", "Drill-down charts", "Funnel analysis"],
+      images: [["img/meta.jpg", "The full Meta-CRM Leads dashboard"]] } },
+
+  { id: "wfm", kind: "work", cat: "leads", label: "Work · Lernern · Looker Studio", title: "WFM Offline Leads Dashboard",
+    thumb: "img/wfm-t.jpg", gh: "",
+    one: "Tracks candidate leads sourced offline, through field teams and job events, all the way to joining, by lead owner, client and region.",
+    facts: [["17,396", "leads tracked"], ["2,693", "candidates joined"], ["39.16%", "conversion"]],
+    cs: {
+      problem: "<p>Most candidates came in offline, through field sourcing, job events and recruiters across regions. Leadership needed to see <b>which lead owners and job events were producing joiners</b>, and spot slow weeks early.</p>",
+      built: ["<b>Executive summary</b> of total leads, conversion % and joined candidates, with week-on-week change and a per-owner view.", "<b>Weekly lead summary</b> by lead owner, client and region.", "Lead acquisition and conversion trend by year and month, and lead status distribution by owner and client.", "Monthly joins per lead owner and weekly registrations for the current month.", "<b>Sourcing breakdown by lead owner and job event</b>, comparing contacted and joined leads across 228 events.", "Daily lead influx and a candidate-level lead summary."],
+      flow: [["WMS", "Offline recruitment system"], ["Lead CRM", "WMS pipeline, call logging"], ["Google Sheets", "System of record"], ["Looker Studio", "Owners, clients, events"]],
+      tools: ["Looker Studio", "Google Sheets", "WMS data", "Calculated fields"],
+      images: [["img/wfm.jpg", "The full WFM Offline Leads dashboard"]] } },
+
+  { id: "online", kind: "work", cat: "train", label: "Work · Lernern · Looker Studio", title: "Online Session Dashboard",
+    thumb: "img/online-t.jpg", gh: "",
+    one: "Tracks every online training class: how many ran, how many learners attended, what was cancelled and how each trainer performed week by week.",
+    facts: [["602", "sessions conducted"], ["3,667", "attendances"], ["6.09", "learners per session"]],
+    cs: {
+      problem: "<p>A team of trainers delivers online classes to apprentices across many courses and modules. L&D needed to know <b>whether sessions actually happened, how many learners showed up, and which trainers were delivering</b>, without chasing spreadsheets.</p>",
+      built: ["<b>KPI tiles</b> for sessions conducted, attendance, cancellations and session efficiency (learners per session), each with week-on-week change.", "A session status funnel: planned, conducted, cancelled and draft.", "<b>A trainer performance matrix</b> showing attendance per trainer, week by week.", "A session trend that drills from year to month to week.", "A full session log of 749 sessions with date, trainer, status, timings, duration, course, module and attendance.", "<b>A candidate summary</b> of modules and competencies assigned vs completed, by cohort, product and client."],
+      logic: [["Session efficiency (learners per session)", "SUM(Attendance) / COUNT(Conducted sessions)\n-- 3,667 / 602 = 6.09"]],
+      tools: ["Looker Studio", "Drill-down charts", "Calculated fields", "Filters by trainer and date"],
+      images: [["img/online.jpg", "The full Online Session dashboard"]] } },
+
+  { id: "onsite", kind: "work", cat: "train", label: "Work · Lernern · Looker Studio", title: "Onsite Session Dashboard",
+    thumb: "img/onsite-t.jpg", gh: "",
+    one: "The same rigour for classroom training at client sites: sessions, attendance and trainer performance, broken down by client and Regional Head.",
+    facts: [["556", "sessions conducted"], ["14,482", "attendances"], ["26", "learners per session"]],
+    cs: {
+      problem: "<p>Trainers also run classes on site, inside client factories and offices. Here the question was not just whether training happened, but <b>which clients were getting it, and whether trainers were allocated where the headcount was</b>.</p>",
+      built: ["<b>KPI tiles</b> for sessions conducted, attendance, cancellations and learners per session, with week-on-week change and filters for trainer, client and date.", "A trainer performance matrix across 14 trainers, and a session trend from year to month to week.", "<b>A client-wise session log</b> of 932 sessions with timings, duration, course and module.", "Conducted vs attendance over time for each trainer.", "A candidate summary of modules and competencies assigned vs completed.", "<b>An allocation summary</b> linking each Regional Head, client and product to its active headcount, so trainer time can follow the people who need it."],
+      logic: [["Learners per session", "SUM(Attendance) / COUNT(Conducted sessions)\n-- 14,482 / 556 = 26"]],
+      tools: ["Looker Studio", "Blends", "Calculated fields", "Filters by trainer, client and date"],
+      images: [["img/onsite.jpg", "The full Onsite Session dashboard"]] } },
+
+  { id: "training", kind: "work", cat: "train", label: "Work · Lernern · Looker Studio", title: "Monthly Training Report for clients",
+    thumb: "img/trn-t.jpg", gh: "",
+    one: "A client-ready monthly report. Pick a client and a month, and it assembles everything their HR team needs, from batches and schedules to assessments, photos and a written summary.",
+    facts: [["10", "report sections"], ["1", "filter per client and month"], ["Monthly", "sent to client HR"]],
+    cs: {
+      problem: "<p>Every month, each client expected a training report showing what had been delivered to their candidates. Building these by hand for every client took time and looked different every time. The fix was <b>one template that builds itself for any client and month</b>.</p>",
+      built: ["<b>Two filters</b>, client and date range, turn the whole report into that client's monthly report.", "<b>Ten sections</b>: batch details, the complete candidate list, the onsite training schedule, course coverage, online and onsite trainee lists, weekly assessment attendance, the training assessment form, training photos, and a written training summary.", "A closing summary paragraph that thanks the client's HR team, so the report can be sent as it is."],
+      tools: ["Looker Studio", "Report design", "Filters and controls", "Google Forms data"],
+      images: [["img/trn.jpg", "The full Monthly Training Report"]] } },
+  { id: "org", kind: "work", cat: "ops", label: "Work · Lernern · HTML and JavaScript", title: "Live Organisation Chart",
+    thumb: "img/org-tree-t.jpg", gh: "https://github.com/Harshvardan23/lernern-org-chart",
+    one: "An interactive company org chart that updates itself from a Google Sheet, so HR edits one sheet and the whole chart stays current.",
+    facts: [["Live", "from Google Sheets"], ["31", "people, 8 departments, 4 levels"], ["3", "work-status colours"]],
+    cs: {
+      problem: "<p>Org charts go out of date the moment someone joins, leaves or changes teams. The company needed one that <b>stays current on its own</b> and lets anyone quickly find a person and see who they report to.</p>",
+      built: ["<b>A live chart</b> that reads the team list from a published Google Sheet every time it loads, so updating the sheet updates the chart.", "Search for anyone, expand or collapse teams, fit the chart to the screen and refresh the data.", "Photos with initials as a fallback, plus <b>status dots</b> for in office, working from home or on leave.", "A profile pop-up for each person: role, department, who they report to, mobile, joining date, date of birth and blood group.", "Built as a single HTML file using the d3 org-chart library, so it's easy to host and share."],
+      flow: [["Google Sheet", "HR keeps the team list up to date"], ["Published CSV", "Read on every load"], ["d3 org chart", "Builds the interactive tree"], ["Browser", "Search, expand, details"]],
+      tools: ["HTML", "JavaScript", "d3-org-chart", "Google Sheets"],
+      images: [["img/org-tree.jpg", "The whole company: all 31 people, their roles, departments and live status"], ["img/org-show.jpg", "The project at a glance: how it stays live, its features and the code"]] } },
+
+  { id: "cs50", kind: "personal", label: "Course · Harvard CS50 SQL · SQLite", title: "CS50 SQL and the WellSpring Café database",
+    thumb: "img/cs50-show-t.jpg", gh: "https://github.com/Harshvardan23/CS50-SQL-INTRODUCTION-TO-DATA-BASES-",
+    one: "Harvard's Introduction to Databases with SQL, completed week by week, ending in my own final project: a full database for a multi-city healthy café chain.",
+    facts: [["16", "tables in the final project"], ["8 + 14", "views and indexes, plus a trigger"], ["19", "problem sets solved"]],
+    cs: {
+      problem: "<p>I took Harvard's CS50 SQL course to build a strong, formal foundation in databases, beyond the SQL I used every day at work: querying, relating, designing, writing, viewing, optimising and scaling. The course ends with a final project you design yourself.</p>",
+      built: ["<b>All 19 problem sets across 8 weeks</b>, from querying and joins (Players, Moneyball) to schema design (ATL, Union Square Donuts), writing and cleaning data (Meteorite Cleaning), views (Census Taker, Bed and Breakfast), indexes (In a Snap, your.harvard) and using SQL from Python (Don't Panic!).", "<b>Final project: WellSpring Café</b>, a database for a multi-city healthy café chain covering branches, staff, customers, memberships, reservations, orders, products, suppliers, raw materials and yearly finances.", "<b>16 tables</b> linked with foreign keys and NOT NULL rules, grouped into five parts of the business: branches and people, customers, sales, supply chain and finance.", "<b>8 views</b> for common questions, such as what each customer ordered and spent, and <b>14 indexes</b> on the busiest lookups (order dates, customer emails, membership status).", "<b>A trigger</b> that gives every new employee an active status automatically.", "A full design document with scope, functional requirements and an entity-relationship diagram, plus a video walkthrough."],
+      flow: [["Design", "Scope, requirements and ERD"], ["Schema", "16 tables, keys and constraints"], ["Optimise", "Views, indexes, a trigger"], ["Query", "Typical questions in queries.sql"]],
+      logic: [["Trigger: new employees start as active", "CREATE TRIGGER new_employee_status_trigger\nAFTER INSERT ON employees\nFOR EACH ROW\nBEGIN\n    INSERT INTO employment_status (employees_id, status)\n    VALUES (new.id, 'active');\nEND;"], ["View: what each customer ordered and spent", "CREATE VIEW customer_order_summary AS\nSELECT customers.id AS customer_id, first_name, last_name,\n       COUNT(orders.id) AS total_orders,\n       SUM(orders.price) AS total_spent\nFROM customers\nJOIN orders ON orders.customers_id = customers.id\nGROUP BY customers.id;"], ["Four joins: who bought what, where", "SELECT first_name, last_name, product_name,\n       cafe_locations.name AS cafe_name\nFROM customers\nJOIN orders ON orders.customers_id = customers.id\nJOIN cafe_locations ON cafe_locations.id = orders.cafe_location_id\nJOIN ordered_products ON ordered_products.order_id = orders.id\nJOIN products ON products.id = ordered_products.product_id;"]],
+      tools: ["SQL", "SQLite", "Python", "Database design", "ERD", "Views", "Indexes", "Triggers"],
+      images: [["img/cs50-show.jpg", "The project at a glance: schema, views, indexes, a real query and the 8-week course"], ["img/cs50-schema.jpg", "The schema table by table: every column, type, primary key and foreign key"], ["img/erd.jpg", "Entity-relationship diagram of the WellSpring Café database"]] } }
+];
+
+function projCard(p) {
+  const tags = { ops: "Operations", train: "Training", leads: "Leads", personal: p.kind === "personal" && p.label.startsWith("Course") ? "Course" : "Personal" };
+  const imgs = (p.cs && p.cs.images && p.cs.images.length) ? p.cs.images : (p.thumb ? [[p.thumb, p.title]] : []);
+  const arrows = imgs.length > 1 ? `<button type="button" class="g-btn g-prev" aria-label="Previous image" disabled>←</button><button type="button" class="g-btn g-next" aria-label="Next image">→</button>` : "";
+  const media = p.art && !p.thumb
+    ? `<div class="art-wrap">${p.art}</div>`
+    : `<div class="win"><div class="win-bar"><i></i><i></i><i></i><span class="g-cap">${esc(imgs[0][1])}</span></div><div class="win-body"><button type="button" class="g-zoom" aria-label="Open this image full size">⤢ Enlarge</button>${imgs.length > 1 ? `<b class="g-count">1 / ${imgs.length}</b>` : ""}<div class="gal" data-i="0">${imgs.map(im => `<div class="gslide" data-cap="${esc(im[1])}"><img src="${im[0]}" alt="${esc(im[1])}" loading="lazy"></div>`).join("")}</div>${arrows}<span class="g-hint" hidden>${p.id === "crm" ? "Scroll inside to see all 15 slides ↓" : p.id === "org" ? "Scroll inside to see the whole company ↓" : p.id === "cs50" ? "Scroll inside to see the full project ↓" : "Scroll inside to see the full dashboard ↓"}</span></div></div>`;
+  return `<article class="pcard feat" data-kind="${p.kind}" data-cat="${p.cat || "personal"}">
+<div class="shot"><span class="ptag">${tags[p.cat || "personal"]}</span>${media}</div>
+<div class="pbody"><span class="plabel">${esc(p.label)}</span><h3>${esc(p.title)}</h3><p>${esc(p.one)}</p>
+<div class="pfacts">${p.facts.map(f => `<span><b>${esc(f[0])}</b>${esc(f[1])}</span>`).join("")}</div>
+<div class="pacts"><button type="button" data-open="${p.id}">Read case study <span>→</span></button>${p.gh ? `<a href="${p.gh}">GitHub ↗</a>` : ""}</div></div></article>`;
+}
+const track = document.getElementById("workGrid");
+track.innerHTML = projects.map(projCard).join("");
+const cards = [...track.querySelectorAll(".pcard")];
+const dotsEl = document.getElementById("slDots");
+let visible = cards;
+function curIndex() { return Math.round(track.scrollLeft / (track.clientWidth + 28)); }
+function go(i) {
+  i = Math.max(0, Math.min(visible.length - 1, i));
+  track.scrollTo({ left: i * (track.clientWidth + 28), behavior: matchMedia("(prefers-reduced-motion: reduce)").matches || document.documentElement.classList.contains("still") ? "auto" : "smooth" });
+}
+function paint() {
+  const i = Math.min(curIndex(), visible.length - 1);
+  const card = visible[i];
+  document.getElementById("slNum").textContent = String(i + 1).padStart(2, "0");
+  document.getElementById("slTot").textContent = "/ " + String(visible.length).padStart(2, "0");
+  document.getElementById("slName").textContent = card ? card.querySelector("h3").textContent : "";
+  dotsEl.querySelectorAll("button").forEach((d, k) => d.setAttribute("aria-current", k === i));
+  ["slPrev", "slPrev2"].forEach(id => document.getElementById(id).disabled = i === 0);
+  ["slNext", "slNext2"].forEach(id => document.getElementById(id).disabled = i >= visible.length - 1);
+  cards.forEach(c => c.setAttribute("aria-hidden", c !== card));
+  cards.forEach(c => c.inert = c !== card);
+}
+function buildDots() {
+  dotsEl.innerHTML = visible.map((c, k) => `<button type="button" aria-label="Go to project ${k + 1}: ${esc(c.querySelector("h3").textContent)}"></button>`).join("");
+  dotsEl.querySelectorAll("button").forEach((d, k) => d.addEventListener("click", () => go(k)));
+}
+["slPrev", "slPrev2"].forEach(id => document.getElementById(id).addEventListener("click", () => go(curIndex() - 1)));
+["slNext", "slNext2"].forEach(id => document.getElementById(id).addEventListener("click", () => go(curIndex() + 1)));
+track.addEventListener("keydown", e => { if (e.key === "ArrowRight") { e.preventDefault(); go(curIndex() + 1); } if (e.key === "ArrowLeft") { e.preventDefault(); go(curIndex() - 1); } });
+let raf; track.addEventListener("scroll", () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(paint); });
+addEventListener("resize", () => { go(curIndex()); paint(); });
+buildDots(); paint();
+
+function galSet(gal, i) {
+  const slides = gal.querySelectorAll(".gslide"); const n = slides.length;
+  i = Math.max(0, Math.min(n - 1, i)); gal.dataset.i = i;
+  gal.style.transform = `translateX(${-100 * i}%)`;
+  const body = gal.parentElement, win = body.parentElement;
+  const pv = body.querySelector(".g-prev"), nx = body.querySelector(".g-next");
+  if (pv) pv.disabled = i === 0; if (nx) nx.disabled = i === n - 1;
+  const c = body.querySelector(".g-count"); if (c) c.textContent = `${i + 1} / ${n}`;
+  win.querySelector(".g-cap").textContent = slides[i].dataset.cap;
+  slides.forEach((sl, k) => sl.inert = k !== i);
+  galHint(gal);
+}
+function galHint(gal) {
+  const sl = gal.querySelectorAll(".gslide")[+gal.dataset.i]; const h = gal.parentElement.querySelector(".g-hint");
+  if (sl && h) h.hidden = !(sl.scrollHeight > sl.clientHeight + 40 && sl.scrollTop < 20);
+}
+track.querySelectorAll(".gal").forEach(gal => {
+  galSet(gal, 0);
+  gal.querySelectorAll("img").forEach(im => im.addEventListener("load", () => galHint(gal)));
+  gal.querySelectorAll(".gslide").forEach(sl => sl.addEventListener("scroll", () => galHint(gal), { passive: true }));
+});
+track.addEventListener("click", e => {
+  const b = e.target.closest(".g-btn"); if (!b) return;
+  const gal = b.parentElement.querySelector(".gal");
+  galSet(gal, +gal.dataset.i + (b.classList.contains("g-next") ? 1 : -1));
+});
+addEventListener("resize", () => track.querySelectorAll(".gal").forEach(galHint));
+
+const lb = document.getElementById("lb"), lbImg = document.getElementById("lbImg"), lbCap = document.getElementById("lbCap"), lbBody = document.getElementById("lbBody");
+let lbGal = null, lbI = 0, lbBack = null;
+function lbShow(i) {
+  const slides = lbGal.querySelectorAll(".gslide"); lbI = Math.max(0, Math.min(slides.length - 1, i));
+  const im = slides[lbI].querySelector("img");
+  lbImg.src = im.getAttribute("src"); lbImg.alt = im.alt; lbCap.textContent = slides[lbI].dataset.cap; lbBody.scrollTop = 0;
+  document.getElementById("lbPrev").hidden = document.getElementById("lbNext").hidden = slides.length < 2;
+  document.getElementById("lbPrev").disabled = lbI === 0; document.getElementById("lbNext").disabled = lbI === slides.length - 1;
+}
+function lbOpen(gal) { lbGal = gal; lbBack = document.activeElement; lbShow(+gal.dataset.i); lb.hidden = false; document.documentElement.style.overflow = "hidden"; document.getElementById("lbClose").focus(); }
+function lbClose() { lb.hidden = true; document.documentElement.style.overflow = ""; if (lbGal) galSet(lbGal, lbI); if (lbBack) lbBack.focus(); }
+track.addEventListener("click", e => {
+  const z = e.target.closest(".g-zoom") || (e.target.closest(".gslide img") ? e.target : null); if (!z) return;
+  lbOpen(z.closest(".win-body").querySelector(".gal"));
+});
+document.getElementById("lbClose").addEventListener("click", lbClose);
+document.getElementById("lbPrev").addEventListener("click", () => lbShow(lbI - 1));
+document.getElementById("lbNext").addEventListener("click", () => lbShow(lbI + 1));
+document.addEventListener("keydown", e => { if (lb.hidden) return; if (e.key === "Escape") lbClose(); if (e.key === "ArrowRight") lbShow(lbI + 1); if (e.key === "ArrowLeft") lbShow(lbI - 1); });
+
+document.querySelectorAll(".filters button").forEach(b => b.addEventListener("click", () => {
+  const f = b.dataset.f;
+  document.querySelectorAll(".filters button").forEach(x => x.setAttribute("aria-pressed", x === b));
+  cards.forEach(c => { c.hidden = !(f === "all" || f === c.dataset.cat); });
+  visible = cards.filter(c => !c.hidden);
+  track.scrollTo({ left: 0, behavior: "auto" });
+  buildDots(); paint();
+}));
+
+const cs = document.getElementById("cs");
+let lastFocus = null;
+function openCase(id, push) {
+  const p = projects.find(x => x.id === id);
+  if (!p) return;
+  const c = p.cs;
+  lastFocus = document.activeElement;
+  document.getElementById("csBarTitle").textContent = p.title;
+  document.getElementById("csLabel").textContent = p.label;
+  document.getElementById("csTitle").textContent = p.title;
+  document.getElementById("csOne").textContent = p.one;
+  document.getElementById("csFacts").innerHTML = p.facts.map(f => `<div><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join("");
+  const i = projects.indexOf(p), prev = projects[(i - 1 + projects.length) % projects.length], next = projects[(i + 1) % projects.length];
+  document.getElementById("csBody").innerHTML =
+    `<h3>The problem</h3>${c.problem}` +
+    `<h3>What I built</h3><ul>${c.built.map(x => `<li>${x}</li>`).join("")}</ul>` +
+    (c.flow ? `<h3>How the data flows</h3><div class="flow">${c.flow.map(s => `<div><b>${esc(s[0])}</b><span>${esc(s[1])}</span></div>`).join("<i>→</i>")}</div>` : "") +
+    (c.extra || "") +
+    (c.logic ? `<h3>Logic behind it</h3>${c.logic.map(l => `<p class="cs-code-t">${esc(l[0])}</p><div class="cs-code">${esc(l[1])}</div>`).join("")}` : "") +
+    `<h3>Tools</h3><div class="cs-tools">${c.tools.map(t => `<span>${esc(t)}</span>`).join("")}</div>` +
+    (c.images.length ? `<h3>${c.images.length > 1 ? "The dashboard pages" : "The finished work"}</h3>${c.images.map(m => `<figure class="cs-img"><img src="${m[0]}" alt="${esc(m[1])}" loading="lazy"><figcaption>${esc(m[1])}</figcaption></figure>`).join("")}` : "") +
+    (p.gh ? `<a class="cs-gh" href="${p.gh}">See it on GitHub ↗</a>` : "") +
+    `<div class="cs-next"><button type="button" data-open="${prev.id}">← ${esc(prev.title)}</button><button type="button" data-open="${next.id}">${esc(next.title)} →</button></div>`;
+  cs.hidden = false; cs.classList.add("open"); cs.scrollTop = 0;
+  document.body.style.overflow = "hidden";
+  if (push !== false && location.hash !== "#" + id) history.replaceState(null, "", "#" + id);
+  document.getElementById("csClose").focus();
+}
+function closeCase() {
+  cs.classList.remove("open"); cs.hidden = true;
+  document.body.style.overflow = "";
+  if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+  if (lastFocus) lastFocus.focus();
+}
+document.addEventListener("click", e => { const t = e.target.closest("[data-open]"); if (t) { e.preventDefault(); openCase(t.dataset.open); } });
+document.getElementById("csClose").addEventListener("click", closeCase);
+document.addEventListener("keydown", e => { if (e.key === "Escape" && cs.classList.contains("open")) closeCase(); });
+function fromHash() { const id = location.hash.slice(1); if (projects.some(p => p.id === id)) openCase(id, false); else if (cs.classList.contains("open")) closeCase(); }
+addEventListener("hashchange", fromHash);
+fromHash();
+
+document.getElementById("journeyList").innerHTML = journey.map(j => `<li class="${j[3] || ""}"><span class="yr">${esc(j[0])}</span><b>${esc(j[1])}</b><span>${esc(j[2])}</span></li>`).join("");
+document.getElementById("parts").innerHTML = parts.map((p, i) => `<li><span class="mono" style="color:var(--gold-ink)">Coming</span><b>${esc(p[0])}</b><span>${esc(p[1])}</span></li>`).join("");
+
+/* ---------- motion toggle ---------- */
+const btn = document.getElementById("motion");
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+let motion = !reduce;
+try { const m = localStorage.getItem("hk-motion"); if (m) motion = m === "on"; } catch (e) {}
+function setMotion() {
+  document.documentElement.classList.toggle("still", !motion);
+  btn.setAttribute("aria-pressed", motion);
+  btn.querySelector("span").textContent = motion ? "Motion on" : "Motion off";
+}
+setMotion();
+btn.addEventListener("click", () => { motion = !motion; setMotion(); try { localStorage.setItem("hk-motion", motion ? "on" : "off"); } catch (e) {} });
+}
+</script>
+<style>.grid5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}@media(max-width:900px){.grid5{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}</style>
+</body>
+</html>

@@ -400,21 +400,69 @@ background:linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/20% 100%}
 <style>
 .journey h2{font-size:clamp(36px,4.4vw,64px);margin-bottom:clamp(28px,4vw,48px)}
 .journey h2 em{font-style:normal;color:var(--gold-ink)}
-.tl-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.tl-list li{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line);transition:background .2s,padding .2s}
-.tl-list li:hover{background:var(--lav);padding-inline:12px}
-.tl-list .yr{font:400 clamp(30px,3vw,40px)/1 "DM Serif Display",serif;color:var(--ink)}
-.tl-list b{font-weight:500;font-size:18px}
-.tl-list span{color:var(--mute)}
-.tl-list li.now .yr{color:var(--gold-ink)}
-.tl-list li.now b::after{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#2fd27a;margin-left:10px;vertical-align:middle}
-@media(max-width:700px){.tl-list li{grid-template-columns:minmax(0,1fr);gap:4px}}
+.journey{background:linear-gradient(180deg,#fff 0%,#f7f8fa 100%);overflow:hidden}
+.journey .lede{color:var(--mute);margin:-18px 0 6px;font-size:17px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.replay{font:600 13px "DM Sans",sans-serif;border:1px solid #c29b40;background:#fff;color:#002349;border-radius:999px;padding:7px 14px;cursor:pointer}
+.replay:hover{background:#c29b40;color:#001731}
+.road-scroll{overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;scrollbar-color:#c29b40 #eef1f5;margin:0 calc(-1*max(5vw,16px));padding:0 max(5vw,16px)}
+.road-scroll::-webkit-scrollbar{height:8px}.road-scroll::-webkit-scrollbar-thumb{background:#c29b40;border-radius:8px}.road-scroll::-webkit-scrollbar-track{background:#eef1f5}
+.road{position:relative;margin:0 auto}
+.road svg.route{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.route .base{fill:none;stroke:#dfe5ee;stroke-width:30;stroke-linecap:round}
+.route .edge{fill:none;stroke:#fff;stroke-width:34;stroke-linecap:round}
+.route .done{fill:none;stroke:#002349;stroke-width:30;stroke-linecap:round}
+.route .lane{fill:none;stroke:#fff;stroke-width:2.5;stroke-dasharray:12 14;stroke-linecap:round;opacity:.9}
+.stops{list-style:none;margin:0;padding:0}
+.stop .card{position:absolute;width:var(--cw,300px);background:#fff;border:1px solid #e2e6ed;border-radius:14px;padding:18px 20px 20px;box-shadow:0 1px 2px rgb(0 35 73/.05),0 14px 34px rgb(0 35 73/.08);opacity:0;transition:opacity .5s ease,transform .5s cubic-bezier(.2,.8,.2,1);z-index:1}
+.stop .card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;border-radius:14px 14px 0 0;background:linear-gradient(90deg,#c29b40,#e3c77d,#c29b40)}
+.stop.up .card{transform:translateY(-24px)}.stop.down .card{transform:translateY(24px)}
+.stop.on .card{opacity:1;transform:none}
+.stop .yr{display:block;font:400 clamp(28px,2.6vw,36px)/1 "DM Serif Display",serif;color:#002349;margin:0 0 6px}
+.stop .kind{display:inline-block;font:600 11px "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#94742a;margin-bottom:5px}
+.stop b{display:block;font-weight:600;font-size:17px;color:#002349;margin-bottom:4px}
+.stop p{margin:0;color:var(--mute);font-size:14.5px;line-height:1.45}
+.stop.dest .card{background:#002349;border-color:#002349;box-shadow:0 18px 44px rgb(0 35 73/.28)}
+.stop.dest .yr{color:#c29b40}.stop.dest b{color:#fff}.stop.dest p{color:#dfe6ee}.stop.dest .kind{color:#e3c77d}
+.stop.dest b::after{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#2fd27a;margin-left:10px;vertical-align:middle;box-shadow:0 0 0 4px rgb(47 210 122/.25)}
+.stem{position:absolute;width:2px;margin-left:-1px;background:repeating-linear-gradient(#c29b40 0 4px,transparent 4px 8px);opacity:0;transition:opacity .4s}
+.stop.on .stem{opacity:1}
+.pin{position:absolute;z-index:2;width:44px;height:56px;transform:translate(-50%,-100%) translateY(-26px) scale(.6);opacity:0;transition:transform .55s cubic-bezier(.3,1.6,.5,1),opacity .35s;pointer-events:none;filter:drop-shadow(0 8px 10px rgb(0 35 73/.3))}
+.pin.on{opacity:1;transform:translate(-50%,-100%)}
+.pin svg{display:block;width:100%;height:100%}
+.pin.dest::after{content:"";position:absolute;left:50%;bottom:-6px;width:26px;height:10px;margin-left:-13px;border-radius:50%;border:2px solid #c29b40;animation:pinpulse 1.8s ease-out infinite;opacity:0}
+@keyframes pinpulse{0%{transform:scale(.4);opacity:.9}100%{transform:scale(2.4);opacity:0}}
+.car{position:absolute;z-index:3;left:0;top:0;width:22px;height:38px;margin:-19px 0 0 -11px;pointer-events:none;will-change:transform;filter:drop-shadow(0 6px 8px rgb(0 0 0/.35))}
+.road-start{position:absolute;z-index:2;font:600 11px "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:#94742a;transform:translate(0,-50%);white-space:nowrap;background:#fff;padding:5px 10px;border:1px solid #e8dcc0;border-radius:999px}
+.swipe{display:none;font:600 12px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#94742a}
+.road-scroll.over + .swipe{display:block;margin-top:10px}
+.car{pointer-events:auto;cursor:grab;touch-action:none;outline:none}
+.car::before{content:"";position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%}
+.car::after{content:"";position:absolute;left:50%;top:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;border:2px solid #c29b40;opacity:0;transition:opacity .3s}
+.car.idle::after{animation:carhalo 1.6s ease-out infinite}
+.car:hover::after,.car:focus-visible::after,.car.grab::after{opacity:1;animation:none;background:rgb(194 155 64/.15)}
+.car.grab{cursor:grabbing}
+@keyframes carhalo{0%{transform:scale(.7);opacity:.9}100%{transform:scale(1.5);opacity:0}}
+.drag-tip{position:absolute;z-index:4;transform:translate(-50%,-100%);margin-top:-34px;background:#002349;color:#fff;font:600 12.5px "DM Sans",sans-serif;padding:7px 12px;border-radius:999px;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .4s;box-shadow:0 8px 18px rgb(0 35 73/.3)}
+.drag-tip::after{content:"";position:absolute;left:50%;bottom:-5px;margin-left:-5px;border:5px solid transparent;border-bottom:0;border-top-color:#002349}
+.drag-tip.show{opacity:1}
+.still .car.idle::after{animation:none}
+.still .stop .card,.still .pin,.still .stem{transition:none}.still .pin.dest::after{animation:none}
 </style>
 <section class="journey band" id="journey">
 <div class="wrap">
 <p class="tab">Journey</p>
 <h2>From physics to <em>business decisions</em></h2>
-<ol class="tl-list" id="journeyList"></ol>
+<p class="lede"><span>Ten years on the road, one stop at a time. Grab the car and drive it yourself.</span><button type="button" class="replay" id="replay">↻ Drive again</button></p>
+<div class="road-scroll" id="roadScroll">
+<div class="road" id="road">
+<svg class="route" aria-hidden="true"><path class="edge"/><path class="base"/><path class="done"/><path class="lane"/></svg>
+<ol class="stops" id="journeyList"></ol>
+<span class="road-start" id="roadStart">Start</span>
+<span class="drag-tip" id="dragTip">Drag the car ↔</span>
+<div class="car" id="car" role="slider" tabindex="0" aria-label="Car on the journey road: drag it or use the arrow keys" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><svg viewBox="0 0 24 42"><rect x="2" y="1" width="20" height="40" rx="7" fill="#c29b40"/><rect x="5" y="9" width="14" height="8" rx="2.5" fill="#001731"/><rect x="5" y="27" width="14" height="7" rx="2.5" fill="#001731"/><rect x="4" y="1.5" width="5" height="3" rx="1.5" fill="#fff6d6"/><rect x="15" y="1.5" width="5" height="3" rx="1.5" fill="#fff6d6"/></svg></div>
+</div>
+</div>
+<p class="swipe">Swipe along the road, or drag the car</p>
 </div>
 </section>
 
@@ -451,13 +499,13 @@ const parts = [
   ["Contact", "Email, LinkedIn, CV"]
 ];
 const journey = [
-  ["Dec 2026", "Open to new roles", "Business Analyst and Data Analyst, immediate joiner", "now"],
-  ["2025", "Business Analyst, Lernern", "CEO Office: dashboards, Lead CRM, AOP and workforce planning"],
-  ["2024", "Data Analyst Intern, Droom", "EV market intelligence for leadership"],
-  ["2023", "Joined SRCC", "PGDM in Global Business Operations, 2023 to 2025"],
-  ["2021", "Amazon", "Selling Partner Support, chosen as a Training Matter Expert"],
-  ["2017", "Distil Education", "R&D Specialist, curriculum research and content"],
-  ["2016", "Hansraj College", "BSc Physics"]
+  ["2016", "Hansraj College", "BSc Physics: where the habit of measuring things started.", "Education"],
+  ["2017", "Distil Education", "R&D Specialist: curriculum research and content, rollout tracked in Excel.", "Work"],
+  ["2021", "Amazon", "Selling Partner Support, 40 to 50 seller cases a day, chosen as a Training Matter Expert.", "Work"],
+  ["2023", "Joined SRCC", "PGDM in Global Business Operations, 2023 to 2025.", "Education"],
+  ["2024", "Data Analyst Intern, Droom", "EV market intelligence for the leadership team.", "Work"],
+  ["2025", "Business Analyst, Lernern", "CEO Office: 20+ dashboards, a Lead CRM, AOP and workforce planning.", "Work"],
+  ["Dec 2026", "Open to new roles", "Business Analyst or Data Analyst, immediate joiner. Next stop: your team.", "Next stop", "dest"]
 ];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 document.getElementById("stats").innerHTML = stats.map(s => `<div class="stat${s.big ? " big" : ""}"><div class="serif">${esc(s.n)}</div><p>${esc(s.t)}</p></div>`).join("");
@@ -800,7 +848,108 @@ function fromHash() { const id = location.hash.slice(1); if (projects.some(p => 
 addEventListener("hashchange", fromHash);
 fromHash();
 
-document.getElementById("journeyList").innerHTML = journey.map(j => `<li class="${j[3] || ""}"><span class="yr">${esc(j[0])}</span><b>${esc(j[1])}</b><span>${esc(j[2])}</span></li>`).join("");
+const ICON = {
+  "Education": '<path d="M15 20l8-4 8 4-8 4z M18.5 22v4c0 1.5 9 1.5 9 0v-4" fill="none" stroke="#002349" stroke-width="1.8" stroke-linejoin="round"/>',
+  "Work": '<rect x="15.5" y="18" width="15" height="10" rx="1.8" fill="none" stroke="#002349" stroke-width="1.8"/><path d="M20 18v-2.2h6V18" fill="none" stroke="#002349" stroke-width="1.8"/>',
+  "Next stop": '<path d="M19 29V14.5 M19 15h9l-2.2 3.2L28 21.5h-9" fill="none" stroke="#c29b40" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>'
+};
+document.getElementById("journeyList").innerHTML = journey.map((j, i) => `<li class="stop ${i % 2 ? "down" : "up"}${j[4] ? " " + j[4] : ""}"><span class="stem"></span><div class="card"><span class="kind">${esc(j[3])}</span><span class="yr">${esc(j[0])}</span><b>${esc(j[1])}</b><p>${esc(j[2])}</p></div></li>`).join("");
+(() => {
+  const sc = document.getElementById("roadScroll"), road = document.getElementById("road"), svg = road.querySelector("svg"), P = [...svg.querySelectorAll("path")], done = svg.querySelector(".done");
+  const stops = [...road.querySelectorAll(".stop")], car = document.getElementById("car"), startTag = document.getElementById("roadStart");
+  const pins = stops.map((st, i) => { const d = st.classList.contains("dest"); const j = journey[i]; const el = document.createElement("div"); el.className = "pin" + (d ? " dest" : ""); el.innerHTML = `<svg viewBox="0 0 46 58"><path d="M23 57C23 57 44 34.5 44 21.5 44 9.6 34.6 1 23 1S2 9.6 2 21.5C2 34.5 23 57 23 57Z" fill="${d ? "#c29b40" : "#002349"}" stroke="${d ? "#002349" : "#c29b40"}" stroke-width="2.5"/><circle cx="23" cy="21.5" r="12" fill="${d ? "#002349" : "#fff"}"/>${ICON[j[3]] || ""}</svg>`; road.appendChild(el); return el; });
+  let len = 0, pinLen = [], L = 0, over = false, anim = null, played = false;
+  const tip = document.getElementById("dragTip"); let dragging = false, hold = 0, moved = false;
+  const still = () => document.documentElement.classList.contains("still") || matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function lenAtX(x) { let lo = 0, hi = len; for (let k = 0; k < 24; k++) { const m = (lo + hi) / 2; if (done.getPointAtLength(m).x < x) lo = m; else hi = m; } return (lo + hi) / 2; }
+  function layout() {
+    const mob = innerWidth <= 760, gap = mob ? 14 : 22;
+    const avail = sc.clientWidth - (parseFloat(getComputedStyle(sc).paddingLeft) * 2);
+    const cw = mob ? 240 : Math.max(250, Math.min(310, Math.floor((avail - 48 - 3 * gap) / 4)));
+    road.style.setProperty("--cw", cw + "px");
+    const pad = cw / 2 + 24, minW = 2 * pad + 3 * (cw + gap);
+    const W = Math.max(avail, minW); road.style.width = W + "px";
+    const cards = stops.map(st => st.querySelector(".card"));
+    const upH = Math.max(...cards.filter((c, i) => i % 2 === 0).map(c => c.offsetHeight)), dnH = Math.max(...cards.filter((c, i) => i % 2).map(c => c.offsetHeight));
+    const wave = mob ? 26 : 34;
+    const mid = upH + 90 + wave + 8, H = mid + wave + 44 + dnH + 22;
+    road.style.height = H + "px";
+    const pts = stops.map((st, i) => [pad + i * (W - 2 * pad) / (stops.length - 1), mid + (i % 2 ? wave : -wave)]);
+    stops.forEach((st, i) => {
+      const [x, y] = pts[i], c = cards[i], stem = st.querySelector(".stem");
+      const left = Math.max(0, Math.min(W - cw, x - cw / 2)); c.style.left = left + "px";
+      stem.style.left = x + "px";
+      if (i % 2 === 0) { c.style.top = (y - 90 - c.offsetHeight) + "px"; stem.style.top = (y - 90) + "px"; stem.style.height = "22px"; }
+      else { c.style.top = (y + 44) + "px"; stem.style.top = (y + 17) + "px"; stem.style.height = "27px"; }
+    });
+    let d = `M 0 ${mid} C ${pad * .6} ${mid}, ${pts[0][0] - pad * .5} ${pts[0][1]}, ${pts[0][0]} ${pts[0][1]}`;
+    for (let i = 1; i < pts.length; i++) { const [x0, y0] = pts[i - 1], [x1, y1] = pts[i], h = (x1 - x0) / 2; d += ` C ${x0 + h} ${y0}, ${x1 - h} ${y1}, ${x1} ${y1}`; }
+    const E = pts[pts.length - 1]; d += ` C ${E[0] + pad * .5} ${E[1]}, ${W - pad * .4} ${mid}, ${W} ${mid}`;
+    P.forEach(p => p.setAttribute("d", d));
+    len = done.getTotalLength(); done.style.strokeDasharray = len;
+    pinLen = pts.map(([x]) => lenAtX(x));
+    pins.forEach((pn, i) => { pn.style.left = pts[i][0] + "px"; pn.style.top = (pts[i][1] - 12) + "px"; });
+    startTag.style.left = "6px"; startTag.style.top = (mid - 36) + "px";
+    over = W > avail + 4; sc.classList.toggle("over", over);
+    if (!anim) draw(still() ? len : (!played ? 0 : (over ? scrollTarget() : len)));
+  }
+  function scrollTarget() { const max = sc.scrollWidth - sc.clientWidth, f = max > 0 ? sc.scrollLeft / max : 1; return lenAtX(sc.scrollLeft - parseFloat(getComputedStyle(sc).paddingLeft) + sc.clientWidth * (0.55 + 0.45 * f)); }
+  function draw(l) {
+    L = Math.max(0, Math.min(len, l));
+    done.style.strokeDashoffset = len - L;
+    const p = done.getPointAtLength(L), q = done.getPointAtLength(Math.min(len, L + 2)), ang = L >= len - 1 ? 90 : Math.atan2(q.y - p.y, q.x - p.x) * 180 / Math.PI + 90;
+    car.style.transform = `translate(${p.x}px, ${p.y}px) rotate(${ang}deg)`;
+    pinLen.forEach((pl, i) => { const on = L >= pl - 4; pins[i].classList.toggle("on", on); stops[i].classList.toggle("on", on); });
+    car.setAttribute("aria-valuenow", len ? Math.round(L / len * 100) : 0);
+    tip.style.left = p.x + "px"; tip.style.top = p.y + "px";
+  }
+  let driving = false;
+  function follow(l) { const p = done.getPointAtLength(l), pl = parseFloat(getComputedStyle(sc).paddingLeft); sc.scrollLeft = Math.max(0, p.x + pl - sc.clientWidth * 0.55); }
+  function stopDrive() { if (anim) { cancelAnimationFrame(anim); anim = null; } driving = false; }
+  function drive() {
+    if (still()) { draw(len); return; }
+    stopDrive(); draw(0); if (over) sc.scrollLeft = 0;
+    const t0 = performance.now(), T = over ? 7000 : 5200; driving = true;
+    const step = t => { const k = Math.min(1, (t - t0) / T), e = k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2, l = e * len; draw(l); if (over) follow(l); if (k < 1) anim = requestAnimationFrame(step); else { anim = null; setTimeout(() => driving = false, 120); idle(true); } };
+    anim = requestAnimationFrame(step); played = true; idle(false);
+  }
+  sc.addEventListener("scroll", () => { if (over && !still() && !driving && played) requestAnimationFrame(() => draw(scrollTarget())); }, { passive: true });
+  function steer() { driving = true; clearTimeout(hold); hold = setTimeout(() => { if (!anim) driving = false; }, 200); played = true; }
+  function glide(to) {
+    stopDrive(); const from = L, t0 = performance.now(), T = still() ? 0 : Math.min(1400, 350 + Math.abs(to - from) * 1.4); driving = true; played = true;
+    const step = t => { const k = T ? Math.min(1, (t - t0) / T) : 1, e = 1 - Math.pow(1 - k, 3), l = from + (to - from) * e; draw(l); if (over) follow(l); if (k < 1) anim = requestAnimationFrame(step); else { anim = null; steer(); } };
+    anim = requestAnimationFrame(step);
+  }
+  function idle(on) { car.classList.toggle("idle", on && !moved && !still()); tip.classList.toggle("show", on && !moved && !still()); }
+  let edgeRaf = 0, lastX = 0;
+  function dragTo(clientX) {
+    const r = road.getBoundingClientRect(); draw(lenAtX(clientX - r.left));
+  }
+  function edgeScroll() {
+    if (!dragging || !over) return; const sr = sc.getBoundingClientRect(), z = 70;
+    let d = 0; if (lastX > sr.right - z) d = (lastX - (sr.right - z)) / 4; else if (lastX < sr.left + z) d = -((sr.left + z) - lastX) / 4;
+    if (d) { sc.scrollLeft += Math.max(-12, Math.min(12, d)); dragTo(lastX); }
+    edgeRaf = requestAnimationFrame(edgeScroll);
+  }
+  car.addEventListener("pointerdown", e => {
+    e.preventDefault(); stopDrive(); dragging = true; driving = true; played = true; moved = true; idle(false);
+    car.classList.add("grab"); car.setPointerCapture(e.pointerId); lastX = e.clientX; cancelAnimationFrame(edgeRaf); edgeRaf = requestAnimationFrame(edgeScroll);
+  });
+  car.addEventListener("pointermove", e => { if (!dragging) return; lastX = e.clientX; dragTo(e.clientX); });
+  const endDrag = () => { if (!dragging) return; dragging = false; car.classList.remove("grab"); cancelAnimationFrame(edgeRaf); clearTimeout(hold); hold = setTimeout(() => { driving = false; }, 250); };
+  car.addEventListener("pointerup", endDrag); car.addEventListener("pointercancel", endDrag); car.addEventListener("lostpointercapture", endDrag);
+  car.addEventListener("keydown", e => {
+    const k = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1 }[e.key];
+    if (k) { e.preventDefault(); stopDrive(); moved = true; idle(false); played = true; driving = true; draw(L + k * len * 0.03); if (over) follow(L); clearTimeout(hold); hold = setTimeout(() => driving = false, 250); }
+    if (e.key === "Home" || e.key === "End") { e.preventDefault(); stopDrive(); moved = true; idle(false); glide(e.key === "Home" ? 0 : len); }
+  });
+  document.getElementById("replay").addEventListener("click", () => { draw(0); setTimeout(drive, 250); });
+  new IntersectionObserver((es, ob) => { if (es.some(e => e.isIntersecting)) { ob.disconnect(); drive(); } }, { threshold: 0.35 }).observe(road);
+  addEventListener("resize", () => requestAnimationFrame(layout));
+  if (document.fonts) document.fonts.ready.then(layout);
+  new MutationObserver(() => { if (still()) { cancelAnimationFrame(anim); anim = null; draw(len); } }).observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
+  layout();
+})();
 document.getElementById("parts").innerHTML = parts.map((p, i) => `<li><span class="mono" style="color:var(--gold-ink)">Coming</span><b>${esc(p[0])}</b><span>${esc(p[1])}</span></li>`).join("");
 
 /* ---------- motion toggle ---------- */

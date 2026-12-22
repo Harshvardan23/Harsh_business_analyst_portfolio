@@ -583,6 +583,70 @@ background:linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/20% 100%}
 </section>
 
 <style>
+.content{background:#f7f8fa}
+.content h2{font-size:clamp(36px,4.4vw,64px);margin-bottom:12px}
+.content h2 em{font-style:normal;color:var(--gold-ink)}
+.content .lede{color:var(--mute);max-width:760px;margin:0 0 26px;font-size:17px}
+.ig-head{display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;gap:22px;align-items:center;background:#002349;color:#fff;border-radius:18px;padding:20px 24px;margin:0 0 22px;box-shadow:0 18px 40px rgb(0 35 73/.22)}
+.ig-av{width:64px;height:64px;border-radius:50%;padding:3px;background:conic-gradient(#c29b40,#e3c77d,#c29b40)}
+.ig-av img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 20%;background:#001731;display:block}
+.ig-id b{display:block;font:400 26px/1.1 "DM Serif Display",serif}
+.ig-id span{color:#a9b6c6;font-size:14.5px}
+.ig-stats{grid-column:3;grid-row:1;justify-content:center;display:flex;gap:26px;flex-wrap:wrap}
+.ig-stats div{text-align:left}
+.ig-stats strong{display:block;font:400 30px/1 "DM Serif Display",serif;color:#c29b40}
+.ig-stats small{color:#dfe6ee;font-size:12.5px}
+.ig-follow{grid-column:4;grid-row:1;justify-self:end;font:600 14px "DM Sans",sans-serif;color:#001731;background:#c29b40;border-radius:999px;padding:11px 18px;text-decoration:none;white-space:nowrap}
+.ig-follow:hover{background:#fff}
+.ig-filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.ig-filters button{font:500 14px "DM Sans",sans-serif;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid #c9d1dc;background:#fff;color:#002349;cursor:pointer}
+.ig-filters button[aria-pressed=true]{background:#002349;border-color:#002349;color:#fff}
+.ig-filters button span{opacity:.6;margin-left:6px}
+.reel-wrap{position:relative}
+.reels{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 2px 18px;margin:0 -2px;scrollbar-width:thin;scrollbar-color:#c29b40 #e8ecf1;list-style:none}
+.reels::-webkit-scrollbar{height:8px}.reels::-webkit-scrollbar-thumb{background:#c29b40;border-radius:8px}.reels::-webkit-scrollbar-track{background:#e8ecf1}
+.reel{flex:0 0 clamp(190px,17vw,224px);scroll-snap-align:start}
+.reel[hidden]{display:none}
+.reel a{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid #e2e6ed;border-radius:16px;overflow:hidden;box-shadow:0 1px 2px rgb(0 35 73/.05),0 12px 28px rgb(0 35 73/.08);transition:transform .25s,box-shadow .25s,border-color .25s;height:100%}
+.reel a:hover{transform:translateY(-5px);border-color:#c29b40;box-shadow:0 20px 40px rgb(0 35 73/.16)}
+.reel .th{display:block;position:relative;aspect-ratio:241/329;background:#e8ecf1;overflow:hidden}
+.reel .th img{width:100%;height:100%;object-fit:cover;display:block}
+.reel .vw{position:absolute;left:10px;bottom:10px;display:flex;align-items:center;gap:6px;background:rgb(0 23 49/.86);color:#fff;font:600 13px "DM Sans",sans-serif;padding:5px 10px;border-radius:999px}
+.reel .vw svg{width:14px;height:14px}
+.reel .top{position:absolute;top:10px;left:10px;background:#c29b40;color:#001731;font:700 11px "JetBrains Mono",monospace;letter-spacing:.08em;padding:4px 8px;border-radius:6px}
+.reel .tx,.reel .sr,.reel .go{display:block}.reel .tx{padding:12px 14px 14px}
+.reel .sr{display:block;font:600 10.5px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#94742a;margin-bottom:4px}
+.reel b{display:block;font-weight:600;font-size:14.5px;line-height:1.35;color:#002349}
+.reel .go{display:block;margin-top:8px;font-size:12.5px;color:#7a8696}
+.rl-arrow{position:absolute;top:42%;transform:translateY(-50%);z-index:3;width:48px;height:48px;border-radius:50%;border:1px solid #c29b40;background:#002349;color:#fff;font-size:19px;cursor:pointer;box-shadow:0 10px 24px rgb(0 35 73/.28)}
+.rl-arrow:hover{background:#c29b40;color:#001731}
+.rl-arrow.prev{left:-22px}.rl-arrow.next{right:-22px}
+.rl-arrow:disabled{opacity:0;pointer-events:none}
+.ig-note{color:#7a8696;font-size:13px;margin:4px 0 0}
+@media(max-width:1100px){.ig-head{grid-template-columns:auto minmax(0,1fr) auto}.ig-follow{grid-column:3}.ig-stats{grid-column:1/-1;grid-row:2;justify-content:flex-start}}@media(max-width:900px){.ig-head{grid-template-columns:auto minmax(0,1fr)}.ig-stats{grid-column:1/-1;grid-row:2;display:grid;grid-template-columns:1fr 1fr;gap:16px 22px}.ig-follow{grid-column:1/-1;grid-row:3;justify-self:stretch;text-align:center}.rl-arrow{display:none}}
+</style>
+<section class="content band" id="content">
+<div class="wrap">
+<p class="tab">Content</p>
+<h2>Teaching what <em>tutorials skip</em></h2>
+<p class="lede">On Instagram as @datadudeharsh, I break down real interview questions and the formulas I use at work: real problems, real queries, real dashboards.</p>
+<div class="ig-head">
+<span class="ig-av"><img src="person.png" alt=""></span>
+<div class="ig-id"><b>@datadudeharsh</b><span>Harsh Vardan · Business Analyst</span></div>
+<a class="ig-follow" href="https://www.instagram.com/datadudeharsh/" target="_blank" rel="noopener">Follow on Instagram ↗</a>
+<div class="ig-stats"><div><strong>21</strong><small>reels</small></div><div><strong>38K+</strong><small>total views</small></div><div><strong>11K</strong><small>on the top reel</small></div><div><strong>339</strong><small>followers</small></div></div>
+</div>
+<div class="ig-filters" id="igFilters"></div>
+<div class="reel-wrap">
+<button type="button" class="rl-arrow prev" id="rlPrev" aria-label="Scroll reels back">←</button>
+<ol class="reels" id="reels"></ol>
+<button type="button" class="rl-arrow next" id="rlNext" aria-label="Scroll more reels">→</button>
+</div>
+<p class="ig-note">Numbers as of December 2026. Each card opens the reel on Instagram.</p>
+</div>
+</section>
+
+<style>
 .next h2{font-size:clamp(34px,4vw,52px);margin-bottom:12px}
 .next h2 em{font-style:normal;color:var(--gold-ink)}
 .next>.wrap>p{color:var(--mute);margin:0 0 28px}
@@ -631,8 +695,31 @@ const edu = [
   ["Class 12", "Senior Secondary", "Ravindra Public School", "Completed 2012", 82],
   ["Class 10", "Secondary", "Ravindra Public School", "Completed 2010", 58, "", "5.8", "CGPA"]
 ];
+const reels = [
+  ["Dg7cbPIhOdO", "sql", "SQL Q8 · Part 1: count employees per department", 11000],
+  ["DgxVdCehdiX", "sql", "SQL Q5: customers with at least one order", 4468],
+  ["Df9kEYrvIll", "sql", "SQL Q3: why NULL is not equal to NULL", 2590],
+  ["Dg5FXtfBMq2", "sql", "SQL Q7: highest salary, ties included", 2553],
+  ["Dg-F3RcB0KQ", "sql", "SQL Q8 · Part 2: JOIN to get the department names", 2043],
+  ["Dg2rF1VhItm", "sql", "SQL Q6: employees NOT in Sales or Marketing", 1986],
+  ["DfmZQEOP4e1", "sql", "SQL: the 5 most recently hired employees", 1763],
+  ["DhNa7Gdh1xL", "sql", "My 79-page SQL interview prep document", 1669],
+  ["DgzuM7MBYn5", "excel", "7 Excel things interviewers love to ask", 1584],
+  ["DfuRio8u7BW", "sql", "SQL: earning above their own department's average", 1486],
+  ["DfrpzWLvB49", "sql", "SQL: JOINs and aggregation in one question", 1371],
+  ["DfXjZYBuIk1", "excel", "Excel Part 3: why I use SUBTOTAL, not SUM", 1146],
+  ["DfhLz33OE1N", "sql", "SQL: customers whose orders total over 5,000", 941],
+  ["Df7ohpfP4PO", "sql", "SQL: why the intern topped the salary list", 884],
+  ["DfRugJ9OtCE", "excel", "Excel Part 1: INDEX MATCH over VLOOKUP", 596],
+  ["DhBA6QahKnE", "sql", "SQL Q8 · Part 3: departments above the average", 595],
+  ["DguRmLahXVm", "looker", "Looker Studio Ep 1: a messy sheet into one chart", 420],
+  ["DfUZghPuZO5", "excel", "Excel Part 2: flagging data with IF", 419],
+  ["DfcX_iRPtVu", "excel", "Excel Part 5: 1,000 views, but 312 real people", 338],
+  ["DfZUyPPOfDp", "excel", "Excel Part 4: SUMIFS with four keys", 318],
+  ["Dfet3fxvvGN", "excel", "Excel Part 6: COUNTIFS and 400 wedding guests", 309]
+];
 const parts = [
-  ["Content", "@datadudeharsh and more"], ["Proof", "Recognition and recommendations"],
+  ["Proof", "Recognition and recommendations"],
   ["Contact", "Email, LinkedIn, CV"]
 ];
 const journey = [
@@ -1125,6 +1212,23 @@ document.getElementById("eduGrid").innerHTML = edu.map(e => { const C = 2 * Math
   new IntersectionObserver((es, ob) => { if (es.some(e => e.isIntersecting)) { ob.disconnect(); fill(); } }, { threshold: .3 }).observe(document.getElementById("eduGrid"));
   new MutationObserver(fill).observe(document.documentElement, { attributes: true, attributeFilter: ["class"] }); })();
 document.getElementById("certLink").addEventListener("click", e => { const i = projects.findIndex(p => p.id === "cs50"); if (i < 0) return; e.preventDefault(); document.getElementById("work").scrollIntoView({ behavior: "smooth" }); setTimeout(() => { const f = document.querySelector('.filters button[data-f="all"]'); if (f) f.click(); const dots = document.querySelectorAll("#slDots button"); if (dots[i]) dots[i].click(); }, 500); });
+(() => {
+  const SER = { sql: "SQL interview series", excel: "Excel at work", looker: "Looker Studio series" };
+  const fmt = n => n >= 10000 ? Math.round(n / 1000) + "K" : n.toLocaleString("en-IN");
+  const eye = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>';
+  const ul = document.getElementById("reels");
+  ul.innerHTML = reels.map((r, i) => `<li class="reel" data-s="${r[1]}"><a href="https://www.instagram.com/datadudeharsh/reel/${r[0]}/" target="_blank" rel="noopener"><span class="th"><img src="img/reels/${r[0]}.jpg" alt="Reel cover: ${esc(r[2])}" loading="lazy">${i === 0 ? '<span class="top">MOST WATCHED</span>' : ""}<span class="vw">${eye}${fmt(r[3])}</span></span><span class="tx"><span class="sr">${SER[r[1]]}</span><b>${esc(r[2])}</b><span class="go">Watch on Instagram ↗</span></span></a></li>`).join("");
+  const cnt = s => reels.filter(r => s === "all" || r[1] === s).length;
+  const F = [["all", "All reels"], ["sql", "SQL interview"], ["excel", "Excel at work"], ["looker", "Looker Studio"]];
+  const fb = document.getElementById("igFilters");
+  fb.innerHTML = F.map((f, i) => `<button type="button" data-s="${f[0]}" aria-pressed="${i === 0}">${f[1]}<span>${cnt(f[0])}</span></button>`).join("");
+  const items = [...ul.children], pv = document.getElementById("rlPrev"), nx = document.getElementById("rlNext");
+  const arrows = () => { pv.disabled = ul.scrollLeft < 8; nx.disabled = ul.scrollLeft + ul.clientWidth >= ul.scrollWidth - 8; };
+  fb.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; fb.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); items.forEach(li => li.hidden = !(b.dataset.s === "all" || li.dataset.s === b.dataset.s)); ul.scrollLeft = 0; arrows(); });
+  const step = () => Math.max(220, ul.clientWidth * 0.8);
+  pv.addEventListener("click", () => ul.scrollBy({ left: -step() })); nx.addEventListener("click", () => ul.scrollBy({ left: step() }));
+  ul.addEventListener("scroll", () => requestAnimationFrame(arrows), { passive: true }); addEventListener("resize", arrows); arrows();
+})();
 document.getElementById("parts").innerHTML = parts.map((p, i) => `<li><span class="mono" style="color:var(--gold-ink)">Coming</span><b>${esc(p[0])}</b><span>${esc(p[1])}</span></li>`).join("");
 
 /* ---------- motion toggle ---------- */

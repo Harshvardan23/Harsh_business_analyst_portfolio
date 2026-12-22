@@ -655,14 +655,62 @@ background:linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/20% 100%}
 .next li b{display:block;font-weight:500}
 .next li span{font-size:14px;color:var(--mute)}
 </style>
-<section class="next band" id="next">
-<div class="wrap">
-<h2>More sections <em>coming</em></h2>
-<p>Draft: this page is being built one part at a time. These come next.</p>
-<ol id="parts"></ol>
+<style>
+.contact{background:#002349;color:#fff;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;right:-180px;top:-180px;width:520px;height:520px;border-radius:50%;border:1px solid rgb(194 155 64/.22);box-shadow:0 0 0 70px rgb(194 155 64/.04),0 0 0 140px rgb(194 155 64/.03)}
+.contact .wrap{position:relative}
+.contact .tab{color:#c29b40}
+.ct-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px;align-items:start}
+.contact h2{font-size:clamp(44px,6vw,88px);line-height:1;margin:0 0 20px;color:#fff}
+.contact h2 em{font-style:normal;color:#c29b40}
+.ct-lede{color:#c9d3df;font-size:18px;max-width:520px;margin:0 0 24px}
+.ct-tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 30px;padding:0;list-style:none}
+.ct-tags li{font:500 13.5px "DM Sans",sans-serif;border:1px solid rgb(255 255 255/.22);border-radius:999px;padding:7px 14px;color:#e8edf3}
+.ct-tags li b{color:#c29b40;font-weight:600}
+.ct-cta{display:flex;flex-wrap:wrap;gap:12px}
+.ct-btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font:600 15.5px "DM Sans",sans-serif;text-decoration:none;transition:background .2s,color .2s,border-color .2s}
+.ct-btn svg{width:19px;height:19px}
+.ct-btn.gold{background:#c29b40;color:#001731}.ct-btn.gold:hover{background:#fff}
+.ct-btn.line{border:1px solid rgb(255 255 255/.35);color:#fff}.ct-btn.line:hover{border-color:#c29b40;color:#c29b40}
+.ct-list{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.ct-card{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:16px;align-items:center;background:rgb(255 255 255/.05);border:1px solid rgb(255 255 255/.12);border-radius:16px;padding:18px 18px 18px 20px;transition:border-color .2s,background .2s,transform .2s}
+.ct-card:hover{border-color:#c29b40;background:rgb(255 255 255/.08);transform:translateY(-2px)}
+.ct-ic{width:52px;height:52px;border-radius:14px;background:rgb(194 155 64/.14);color:#c29b40;display:grid;place-items:center}
+.ct-ic svg{width:24px;height:24px}
+.ct-card small{display:block;font:600 11px "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#c29b40;margin-bottom:4px}
+.ct-card a.v{color:#fff;text-decoration:none;font-size:17px;font-weight:500;overflow-wrap:break-word}
+.ct-card a.v::after{content:"";position:absolute;inset:0;border-radius:16px}
+.ct-card{position:relative}
+.ct-card a.v:focus-visible{outline:none}.ct-card:has(a.v:focus-visible){outline:2px solid #c29b40;outline-offset:3px}
+.ct-act{position:relative;z-index:1;font:500 13.5px "DM Sans",sans-serif;color:#dfe6ee;background:transparent;border:1px solid rgb(255 255 255/.25);border-radius:999px;min-height:40px;padding:0 14px;cursor:pointer;white-space:nowrap;text-decoration:none;display:inline-flex;align-items:center}
+.ct-act:hover{border-color:#c29b40;color:#c29b40}
+.ct-act.ok{background:#c29b40;border-color:#c29b40;color:#001731}
+.site-foot{background:#001731;color:#8fa0b4;font-size:13.5px}
+.site-foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding-top:22px;padding-bottom:22px}
+.site-foot a{color:#c9d3df;text-decoration:none}.site-foot a:hover{color:#c29b40}
+@media(max-width:900px){.ct-grid{grid-template-columns:1fr;gap:34px}.ct-card{grid-template-columns:44px minmax(0,1fr);padding:16px}.ct-ic{width:44px;height:44px}.ct-act{grid-column:2;justify-self:start}span.ct-act{display:none}.ct-card a.v{font-size:15.5px}.ct-btn{flex:1 1 100%;justify-content:center}}
+</style>
+<section class="contact band" id="contact">
+<div class="wrap ct-grid">
+<div>
+<p class="tab">Contact</p>
+<h2>Let's <em>talk.</em></h2>
+<p class="ct-lede">I'm looking for Business Analyst and Data Analyst roles where data drives real decisions. If you're hiring, or just want to talk dashboards and SQL, I'd love to hear from you.</p>
+<ul class="ct-tags"><li><b>Immediate</b> joiner</li><li>Based in <b>Delhi</b></li><li>Open to <b>any location</b></li></ul>
+<div class="ct-cta">
+<a class="ct-btn gold" href="mailto:harshkumar.srccgbo@gmail.com?subject=Hello%20Harsh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email me</a>
+<a class="ct-btn line" href="Harsh-Kumar-CV.pdf" download="Harsh-Kumar-CV.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>Download CV</a>
+</div>
+</div>
+<ul class="ct-list">
+<li class="ct-card"><span class="ct-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>Email</small><a class="v" href="mailto:harshkumar.srccgbo@gmail.com">harshkumar.srccgbo@gmail.com</a></span><button type="button" class="ct-act" id="copyMail" data-v="harshkumar.srccgbo@gmail.com">Copy</button></li>
+<li class="ct-card"><span class="ct-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.67 4.8 6.13V21h-4v-5.13c0-1.22-.02-2.8-1.7-2.8-1.71 0-1.97 1.33-1.97 2.71V21h-4z"/></svg></span><span><small>LinkedIn</small><a class="v" href="https://www.linkedin.com/in/harsh-kumar-99263b283/" target="_blank" rel="noopener">in/harsh-kumar-99263b283</a></span><span class="ct-act" aria-hidden="true">Connect ↗</span></li>
+<li class="ct-card"><span class="ct-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></span><span><small>GitHub</small><a class="v" href="https://github.com/Harshvardan23" target="_blank" rel="noopener">github.com/Harshvardan23</a></span><span class="ct-act" aria-hidden="true">View code ↗</span></li>
+<li class="ct-card"><span class="ct-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span><span><small>Instagram</small><a class="v" href="https://www.instagram.com/datadudeharsh/" target="_blank" rel="noopener">@datadudeharsh</a></span><span class="ct-act" aria-hidden="true">Follow ↗</span></li>
+</ul>
 </div>
 </section>
-<span id="contact"></span>
+<footer class="site-foot"><div class="wrap"><span>© 2026 Harsh Kumar · Business Analyst</span><a href="#top">Back to top ↑</a></div></footer>
 
 <script>
 {
@@ -717,10 +765,6 @@ const reels = [
   ["DfcX_iRPtVu", "excel", "Excel Part 5: 1,000 views, but 312 real people", 338],
   ["DfZUyPPOfDp", "excel", "Excel Part 4: SUMIFS with four keys", 318],
   ["Dfet3fxvvGN", "excel", "Excel Part 6: COUNTIFS and 400 wedding guests", 309]
-];
-const parts = [
-  ["Proof", "Recognition and recommendations"],
-  ["Contact", "Email, LinkedIn, CV"]
 ];
 const journey = [
   ["2016", "Hansraj College", "BSc (Hons) Physics: where the habit of measuring things started.", "Education"],
@@ -1229,7 +1273,7 @@ document.getElementById("certLink").addEventListener("click", e => { const i = p
   pv.addEventListener("click", () => ul.scrollBy({ left: -step() })); nx.addEventListener("click", () => ul.scrollBy({ left: step() }));
   ul.addEventListener("scroll", () => requestAnimationFrame(arrows), { passive: true }); addEventListener("resize", arrows); arrows();
 })();
-document.getElementById("parts").innerHTML = parts.map((p, i) => `<li><span class="mono" style="color:var(--gold-ink)">Coming</span><b>${esc(p[0])}</b><span>${esc(p[1])}</span></li>`).join("");
+(() => { const b = document.getElementById("copyMail"); if (!b) return; b.addEventListener("click", async () => { try { await navigator.clipboard.writeText(b.dataset.v); } catch (e) { const t = document.createElement("textarea"); t.value = b.dataset.v; document.body.append(t); t.select(); try { document.execCommand("copy"); } catch (_) {} t.remove(); } b.textContent = "Copied ✓"; b.classList.add("ok"); setTimeout(() => { b.textContent = "Copy"; b.classList.remove("ok"); }, 1800); }); })();
 
 /* ---------- motion toggle ---------- */
 const btn = document.getElementById("motion");

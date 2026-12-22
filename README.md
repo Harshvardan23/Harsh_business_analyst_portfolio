@@ -4,7 +4,7 @@
 
 A one-page portfolio for Business Analysts and Data Analysts. It shows real dashboards instead of a list of skills. It's a single HTML file, needs no coding to edit, and is hosted free on GitHub Pages.
 
-![Demo of the portfolio](img/demo.gif)
+![Demo of the portfolio](demo.gif)
 
 > Came here from my reel? There are two ways to build your own below. **Option A** takes about an evening and needs no code.
 

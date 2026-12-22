@@ -1,6 +1,6 @@
 # Business Analyst Portfolio · Harsh Kumar
 
-**Live site: [harshvardan23.github.io](https://harshvardan23.github.io)**
+**Live site: [harshvardan23.github.io/Harsh_business_analyst_portfolio](https://harshvardan23.github.io/Harsh_business_analyst_portfolio/)**
 
 A one-page portfolio for Business Analysts and Data Analysts. It shows real dashboards instead of a list of skills. It's a single HTML file, needs no coding to edit, and is hosted free on GitHub Pages.
 
@@ -70,7 +70,7 @@ At the end, help me host it for free on GitHub Pages, step by step.
 Start by asking me your first question.
 ```
 
-> Want it to look like this one? Add: *"Use https://harshvardan23.github.io as the reference for layout and features."*
+> Want it to look like this one? Add: *"Use https://harshvardan23.github.io/Harsh_business_analyst_portfolio/ as the reference for layout and features."*
 
 ---
 
